@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Die besten Kopfhörer – Stiftung Warentest</title>
+  <style>
+    :root{font-family:Inter,Arial,sans-serif;color:#142033;background:#f4f6fa}*{box-sizing:border-box}body{margin:0}.wrap{max-width:1100px;margin:0 auto;padding:32px 18px 60px}header{margin-bottom:26px}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:#52637d;font-weight:700}h1{font-size:clamp(28px,5vw,44px);margin:8px 0}.sub{color:#61708a;max-width:760px;line-height:1.55}.controls{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}.controls input,.controls select,.controls button{font:inherit;padding:11px 13px;border:1px solid #cbd5e1;border-radius:9px;background:#fff}.controls input{flex:1;min-width:220px}.controls button{cursor:pointer;background:#172b4d;color:white;border-color:#172b4d}.meta{color:#64748b;font-size:13px;margin:10px 0 14px}.tablebox{overflow:auto;background:white;border:1px solid #dfe5ee;border-radius:14px;box-shadow:0 8px 30px #172b4d0b}table{width:100%;border-collapse:collapse;min-width:720px}th,td{text-align:left;padding:15px 14px;border-bottom:1px solid #edf0f5}th{font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:#64748b;background:#f8fafc}td{font-size:14px}tbody tr:last-child td{border-bottom:0}.rank{font-weight:800;color:#52637d}.grade{font-weight:800;font-size:17px}.price{font-weight:700;white-space:nowrap}a{color:#1456a0;text-decoration:none}a:hover{text-decoration:underline}.empty{padding:36px;text-align:center;color:#64748b}.foot{margin-top:18px;color:#64748b;font-size:12px;line-height:1.5}.pill{display:inline-block;background:#eff4fb;color:#334d70;border-radius:999px;padding:4px 8px;font-size:11px}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="eyebrow">Kopfhörer-Ranking</div>
+      <h1>Die besten Kopfhörer</h1>
+      <p class="sub">Sortiert nach der Note, die auf der idealo-Produktseite direkt beim Eintrag „Stiftung Warentest“ steht. Bei gleicher Note steht das günstigere Modell weiter oben.</p>
+    </header>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Kopfhörer oder Hersteller suchen …" aria-label="Suche">
+      <select id="maxPrice" aria-label="Maximalpreis">
+        <option value="">Alle Preise</option><option value="50">Bis 50 €</option><option value="100">Bis 100 €</option><option value="200">Bis 200 €</option><option value="300">Bis 300 €</option>
+      </select>
+      <button id="reload">Daten neu laden</button>
+    </div>
+    <div class="meta" id="meta">Daten werden geladen …</div>
+    <section class="tablebox">
+      <table>
+        <thead><tr><th>Platz</th><th>Kopfhörer</th><th>Stiftung Warentest</th><th>Preis auf idealo</th><th>Testdatum</th><th>Quelle</th></tr></thead>
+        <tbody id="results"><tr><td colspan="6" class="empty">Lade Ranking …</td></tr></tbody>
+      </table>
+      <div id="empty" class="empty" hidden>Keine passenden Kopfhörer gefunden.</div>
+    </section>
+    <p class="foot"><span class="pill">Hinweis</span> Die Note ist die einzelne Stiftung-Warentest-Bewertung, nicht die Durchschnittsnote aller bei idealo gelisteten Testberichte. Die Rangliste wird durch den geplanten GitHub-Actions-Lauf täglich aktualisiert, sobald ein Lauf erfolgreich abgeschlossen wurde.</p>
+  </main>
+<script>
+  let products = [];
+  const euro = value => value == null ? '—' : new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR'}).format(value);
+  const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  async function loadData(){
+    const meta=document.getElementById('meta');
+    meta.textContent='Daten werden geladen …';
+    try{
+      const response=await fetch('./data/ranking.json?ts='+Date.now(),{cache:'no-store'});
+      if(!response.ok) throw new Error('data/ranking.json nicht gefunden');
+      const data=await response.json();
+      products=Array.isArray(data)?data:(data.products||[]);
+      const stamp=data.generatedAt?new Date(data.generatedAt).toLocaleString('de-DE'):'nicht angegeben';
+      const scanned=Number(data.scannedProductPages||0);
+      meta.textContent=`${products.length} Modelle · ${scanned} Produktseiten geprüft · Letzte Datenerfassung: ${stamp}`;
+      render();
+    }catch(error){
+      products=[];meta.textContent='Fehler beim Laden: '+error.message;render();
+    }
+  }
+  function render(){
+    const query=document.getElementById('search').value.trim().toLowerCase();
+    const maxPrice=Number(document.getElementById('maxPrice').value)||Infinity;
+    const list=products.filter(p=>(p.name||'').toLowerCase().includes(query)&&(p.price==null||p.price<=maxPrice))
+      .sort((a,b)=>(a.warentestGrade??99)-(b.warentestGrade??99)||(a.price??Infinity)-(b.price??Infinity));
+    const tbody=document.getElementById('results');
+    document.getElementById('empty').hidden=list.length!==0;
+    tbody.innerHTML=list.map((p,i)=>`<tr>
+      <td class="rank">${i+1}</td>
+      <td><a href="${escapeHtml(p.url||'#')}" target="_blank" rel="noopener noreferrer">${escapeHtml(p.name||'Unbekannt')}</a></td>
+      <td class="grade">${escapeHtml(p.warentestGradeText||String(p.warentestGrade??'—'))}</td>
+      <td class="price">${escapeHtml(p.priceText||euro(p.price))}</td>
+      <td>${escapeHtml(p.testDate||'—')}</td>
+      <td>${escapeHtml(p.testSource||'Stiftung Warentest')}</td>
+    </tr>`).join('');
+    if(list.length===0) tbody.innerHTML='';
+  }
+  document.getElementById('search').addEventListener('input',render);
+  document.getElementById('maxPrice').addEventListener('change',render);
+  document.getElementById('reload').addEventListener('click',loadData);
+  loadData();
+</script>
+</body>
+</html>
