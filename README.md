@@ -1,63 +1,70 @@
 # idealo Stiftung-Warentest-Kopfhörer-Ranking
 
-Automatische Rangliste für Kopfhörer, deren Produktseite auf idealo einen eigenen Eintrag von **Stiftung Warentest** mit Note anzeigt.
+Eine statische Rangliste, die auf die **einzelne Stiftung-Warentest-Note** eines idealo-Produktes sortiert. Bei gleicher Note kommt der niedrigere Preis zuerst.
 
-## Datenaktualisierung und Runner
+## Ohne Server und ohne API: Browser-Collector
 
-Der Prototyp verwendet Playwright, um sichtbare Texte von Such- und Produktseiten zu lesen. Der GitHub-hosted Runner erhielt beim ersten Live-Test HTTP 403; deshalb ist der Update-Workflow auf einen Linux-x64-Self-hosted-Runner eingestellt.
+Der GitHub-Runner erhielt beim Live-Test HTTP 403 von idealo. Deshalb ruft GitHub Actions idealo nicht mehr auf. Die Erfassung erfolgt stattdessen lokal in deinem normalen Chrome-Browser, während du idealo-Produktseiten selbst öffnest.
 
-**Wichtig:** Dieses Repository ist öffentlich. Einen internen Firmen-Runner nur nach Freigabe durch IT/Security und mit einem passenden Sicherheitskonzept an dieses Repository anbinden. Bei internen oder vertraulichen Tests sollte ein privates Repository verwendet werden. Keine Zugriffssperren, Logins oder Captchas umgehen. Bei HTTP 403/429 beendet das Skript den Lauf und lässt die vorhandene Rangliste unverändert.
+### Collector installieren
 
-Sobald ein freigegebener Runner mit den Labels `self-hosted`, `linux` und `x64` verbunden ist, kann der Workflow manuell gestartet werden; danach läuft er täglich um 03:15 UTC (04:15 Uhr deutscher Winterzeit). Das Skript installiert Playwright/Chromium, testet den Parser und prüft standardmäßig maximal 80 Produktseiten mit 1,8 Sekunden Pause zwischen Seitenaufrufen.
+1. Lade dieses Repository als ZIP herunter und entpacke es.
+2. Öffne in Chrome `chrome://extensions`.
+3. Aktiviere oben rechts **Entwicklermodus**.
+4. Klicke auf **Entpackte Erweiterung laden**.
+5. Wähle den Ordner `extension` aus dem entpackten Repository.
 
-## GitHub Pages aktivieren
+### Produkte erfassen
 
-1. Öffne **Settings → Pages**.
-2. Unter **Build and deployment → Source** wähle **GitHub Actions**.
-3. Nach einem erfolgreichen Datenerfassungslauf veröffentlicht der Workflow **Publish idealo Warentest Ranking** die Website.
-4. Eine erneute Veröffentlichung lässt sich über **Actions → Publish idealo Warentest Ranking → Run workflow** starten.
+1. Öffne eine Kopfhörer-Produktseite auf idealo, zum Beispiel über eine normale Suche.
+2. Auf der Produktseite erscheint unten rechts **„Zum Ranking hinzufügen“**.
+3. Klicke auf den Button. Die Erweiterung liest den sichtbaren Produkttitel, den Preis und die Note aus dem Eintrag **„Stiftung Warentest“**.
+4. Wiederhole das auf den Produktseiten, die du im Ranking haben möchtest.
+5. Klicke auf das Erweiterungssymbol in Chrome und anschließend auf **„ranking.json exportieren“**.
 
-Der Datenerfassungs-Workflow fordert `contents: write` an, damit er `data/ranking.json` committen kann. Der Pages-Workflow fordert `pages: write` und `id-token: write` an.
+Die Erweiterung speichert die gesammelten Produkte lokal im Browser. Sie öffnet keine weiteren Seiten, verwendet keine API und sendet die Daten nicht an einen Server.
 
-## Ranking-Logik
+### Neue Daten auf der Website veröffentlichen
 
-- Vier Suchbegriffe: Kopfhörer, Bluetooth-Kopfhörer, In-Ear-Kopfhörer und Over-Ear-Kopfhörer.
-- Maximal 20 Produktlinks je Suchbegriff, insgesamt maximal 80 verschiedene Produktseiten.
-- Es werden nur Produkte mit einem eindeutig erkannten Stiftung-Warentest-Eintrag berücksichtigt.
-- Die Note wird nicht mit der allgemeinen idealo-Durchschnittsnote der Testberichte verwechselt.
-- Sortierung: beste Stiftung-Warentest-Note zuerst (1,0 ist besser als 2,0), danach günstigerer Preis.
-- Nach erfolgreichem Lauf wird `data/ranking.json` aktualisiert.
+1. Öffne das Repository auf GitHub.
+2. Öffne den Ordner `data` und dann `ranking.json`.
+3. Klicke auf das Stiftsymbol **Edit this file**.
+4. Ersetze den gesamten Dateiinhalt durch den Inhalt deiner exportierten `ranking.json`.
+5. Klicke auf **Commit changes**.
 
-## Einstellungen
+Der GitHub-Pages-Workflow veröffentlicht die aktualisierte Website nach dem Commit automatisch. Dafür muss einmalig unter **Settings → Pages → Build and deployment → Source** die Quelle **GitHub Actions** ausgewählt werden.
 
-| Variable | Standard | Bedeutung |
-|---|---:|---|
-| `MAX_PRODUCTS` | `80` | Maximale Zahl unterschiedlicher Produktseiten pro Lauf |
-| `MAX_PRODUCTS_PER_QUERY` | `20` | Höchstzahl der Links je Suchbegriff |
-| `REQUEST_DELAY_MS` | `1800` | Pause zwischen Seitenaufrufen in Millisekunden |
+## Automatisierung und Grenzen
 
-Die Suchbegriffe können über `IDEALO_SEARCH_QUERIES` als durch `|` getrennte Liste verändert werden. Geprüft wird momentan nur die erste Suchergebnisseite pro Suchbegriff.
+- Kein Self-hosted Runner erforderlich.
+- GitHub Actions verwendet nur den öffentlichen GitHub-Runner für Tests und Website-Deployment.
+- Die eigentliche Datenerfassung läuft in deinem Browser auf den Produktseiten, die du selbst öffnest.
+- Die Rangliste sortiert automatisch nach der Stiftung-Warentest-Note und dann nach Preis.
+- Die Website aktualisiert sich nach jedem Commit von `data/ranking.json`.
+- Es gibt bewusst keinen unbeaufsichtigten Abruf von idealo von einem GitHub-Server. Der vorige GitHub-Runner erhielt HTTP 403; dieser Umbau versucht nicht, diese Serverantwort oder Zugriffsschutzmechanismen zu umgehen.
 
 ## Lokal testen
 
 Benötigt werden Node.js 22 oder neuer und npm.
 
 ```bash
-npm install
-npx playwright install chromium
 npm test
-npm run update-ranking
 ```
 
 ## Dateistruktur
 
 ```text
 .
-├── .github/workflows/update-ranking.yml
-├── .github/workflows/deploy-pages.yml
+├── .github/workflows/
+│   ├── deploy-pages.yml
+│   └── test.yml
 ├── data/ranking.json
+├── extension/
+│   ├── manifest.json
+│   ├── content.js
+│   ├── popup.html
+│   └── popup.js
 ├── scripts/parser.mjs
-├── scripts/update-ranking.mjs
 ├── tests/parser.test.mjs
 ├── index.html
 └── package.json
