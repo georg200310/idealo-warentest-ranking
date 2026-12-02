@@ -1,0 +1,14 @@
+{
+  "name": "idealo-warentest-headphone-ranking",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automatisches, rate-limitiertes Erstellen eines Stiftung-Warentest-Kopfhörer-Rankings für GitHub Pages.",
+  "scripts": {
+    "update-ranking": "node scripts/update-ranking.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "playwright": "1.65.2"
+  }
+}
