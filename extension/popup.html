@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Warentest Collector</title>
+  <style>
+    body{width:320px;margin:0;padding:16px;font:14px Arial,sans-serif;color:#142033;background:#f5f7fb}
+    h1{font-size:18px;margin:0 0 8px}p{color:#5d6b80;line-height:1.45;margin:6px 0 14px}
+    #count{font-weight:700;font-size:26px;margin:12px 0 2px}
+    button{display:block;width:100%;padding:11px;border:0;border-radius:8px;margin:9px 0;background:#173355;color:white;font-weight:700;cursor:pointer}
+    button.secondary{background:#e2e8f0;color:#142033}
+    button.danger{background:#8d2b2b}
+    #status{font-size:12px;min-height:18px;color:#52637d}
+    .hint{font-size:11px;margin-top:12px}
+  </style>
+</head>
+<body>
+  <h1>Stiftung-Warentest-Collector</h1>
+  <div id="count">0</div>
+  <p>Produkte lokal im Browser gesammelt</p>
+  <button id="export">ranking.json exportieren</button>
+  <button id="refresh" class="secondary">Liste aktualisieren</button>
+  <button id="clear" class="danger">Lokale Liste löschen</button>
+  <div id="status"></div>
+  <p class="hint">Öffne eine idealo-Kopfhörer-Produktseite und klicke dort auf „Zum Ranking hinzufügen“. Es werden keine Seiten automatisch aufgerufen.</p>
+  <script src="popup.js"></script>
+</body>
+</html>
