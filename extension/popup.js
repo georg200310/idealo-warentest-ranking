@@ -1,4 +1,5 @@
-const storageApi = globalThis.browser?.storage ?? globalThis.chrome?.storage;\nconst countElement = document.getElementById('count');
+const storageApi = globalThis.browser?.storage ?? globalThis.chrome?.storage;
+const countElement = document.getElementById('count');
 const statusElement = document.getElementById('status');
 
 async function getProducts() {
