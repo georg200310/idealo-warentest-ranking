@@ -2,6 +2,8 @@
   if (window.__idealoWarentestCollectorLoaded) return;
   window.__idealoWarentestCollectorLoaded = true;
 
+  const storageApi = globalThis.browser?.storage ?? globalThis.chrome?.storage;
+
   const normalize = value => String(value || '').replace(/\s+/g, ' ').trim();
 
   function extractWarentest(text) {
