@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "idealo Stiftung-Warentest Collector",
+  "version": "1.0.0",
+  "description": "Speichert die auf einer geöffneten idealo-Produktseite sichtbare Stiftung-Warentest-Note in einer lokalen Kopfhörer-Rangliste.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.idealo.de/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.idealo.de/preisvergleich/OffersOfProduct/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Warentest-Ranking Collector",
+    "default_popup": "popup.html"
+  }
+}
