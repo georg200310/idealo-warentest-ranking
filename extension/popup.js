@@ -1,8 +1,8 @@
-const countElement = document.getElementById('count');
+const storageApi = globalThis.browser?.storage ?? globalThis.chrome?.storage;\nconst countElement = document.getElementById('count');
 const statusElement = document.getElementById('status');
 
 async function getProducts() {
-  const result = await chrome.storage.local.get({ products: [] });
+  const result = await storageApi.local.get({ products: [] });
   return Array.isArray(result.products) ? result.products : [];
 }
 
@@ -39,7 +39,7 @@ document.getElementById('export').addEventListener('click', async () => {
 
 document.getElementById('clear').addEventListener('click', async () => {
   if (!confirm('Alle lokal gespeicherten Produkte löschen?')) return;
-  await chrome.storage.local.set({ products: [] });
+  await storageApi.local.set({ products: [] });
   await refreshCount();
   statusElement.textContent = 'Lokale Liste gelöscht.';
 });
