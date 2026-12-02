@@ -1,4 +1,4 @@
-name: Test ranking parser
+name: Test browser collector and ranking parser
 
 on:
   push:
@@ -20,5 +20,13 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: JavaScript-Syntax prüfen
+        run: |
+          node --check extension/content.js
+          node --check extension/popup.js
+          node --check scripts/parser.mjs
+          node --check tests/parser.test.mjs
+      - name: Erweiterungsmanifest prüfen
+        run: node -e "JSON.parse(require('node:fs').readFileSync('extension/manifest.json', 'utf8'))"
       - name: Parser-Tests ausführen
         run: npm test
