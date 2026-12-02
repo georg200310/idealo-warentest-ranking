@@ -1,10 +1,19 @@
 {
   "manifest_version": 3,
   "name": "idealo Stiftung-Warentest Collector",
-  "version": "1.0.0",
-  "description": "Speichert die auf einer geöffneten idealo-Produktseite sichtbare Stiftung-Warentest-Note in einer lokalen Kopfhörer-Rangliste.",
+  "version": "1.0.1",
+  "description": "Speichert die auf einer geöffneten idealo-Produktseite sichtbare Stiftung-Warentest-Note lokal im Browser.",
   "permissions": ["storage"],
   "host_permissions": ["https://www.idealo.de/*"],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "idealo-warentest-collector@georg200310",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
   "content_scripts": [
     {
       "matches": ["https://www.idealo.de/preisvergleich/OffersOfProduct/*"],
