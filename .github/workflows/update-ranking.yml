@@ -1,8 +1,6 @@
 name: Update Stiftung-Warentest-Kopfhörer-Ranking
 
 on:
-  push:
-    branches: [main]
   schedule:
     # 03:15 UTC = 04:15 Uhr deutscher Winterzeit.
     - cron: '15 3 * * *'
@@ -17,7 +15,9 @@ concurrency:
 
 jobs:
   update-ranking:
-    runs-on: ubuntu-latest
+    # idealo responded HTTP 403 to GitHub-hosted runners.
+    # Register an approved Linux self-hosted runner in this repository.
+    runs-on: [self-hosted, linux, x64]
     timeout-minutes: 25
     steps:
       - name: Repository auschecken
