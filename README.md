@@ -2,25 +2,31 @@
 
 Automatische Rangliste für Kopfhörer, deren Produktseite auf idealo einen eigenen Eintrag von **Stiftung Warentest** mit Note anzeigt.
 
-## Automatische Aktualisierung
+## Datenaktualisierung und Runner
 
-- GitHub Actions prüft täglich um 03:15 UTC (04:15 Uhr deutscher Winterzeit).
-- Es werden vier Suchbegriffe verwendet: Kopfhörer, Bluetooth-Kopfhörer, In-Ear-Kopfhörer und Over-Ear-Kopfhörer.
-- Standardmäßig werden höchstens 20 Produktlinks je Suchbegriff und insgesamt 80 Produktseiten geprüft.
-- Erfasst werden nur Produkte mit einem eindeutig erkannten Stiftung-Warentest-Eintrag.
-- Sortierung: beste Stiftung-Warentest-Note zuerst (1,0 ist besser als 2,0), danach der günstigere Preis.
-- Nach erfolgreichem Lauf wird `data/ranking.json` automatisch aktualisiert.
+Der Prototyp verwendet Playwright, um sichtbare Texte von Such- und Produktseiten zu lesen. Der GitHub-hosted Runner erhielt beim ersten Live-Test HTTP 403; deshalb ist der Update-Workflow auf einen Linux-x64-Self-hosted-Runner eingestellt.
 
-Der erste Lauf wird nach dem Hinzufügen des Workflows auf `main` gestartet. Danach kann er im Tab **Actions** manuell gestartet werden.
+**Wichtig:** Dieses Repository ist öffentlich. Einen internen Firmen-Runner nur nach Freigabe durch IT/Security und mit einem passenden Sicherheitskonzept an dieses Repository anbinden. Bei internen oder vertraulichen Tests sollte ein privates Repository verwendet werden. Keine Zugriffssperren, Logins oder Captchas umgehen. Bei HTTP 403/429 beendet das Skript den Lauf und lässt die vorhandene Rangliste unverändert.
 
-## Website veröffentlichen
+Sobald ein freigegebener Runner mit den Labels `self-hosted`, `linux` und `x64` verbunden ist, kann der Workflow manuell gestartet werden; danach läuft er täglich um 03:15 UTC (04:15 Uhr deutscher Winterzeit). Das Skript installiert Playwright/Chromium, testet den Parser und prüft standardmäßig maximal 80 Produktseiten mit 1,8 Sekunden Pause zwischen Seitenaufrufen.
+
+## GitHub Pages aktivieren
 
 1. Öffne **Settings → Pages**.
 2. Unter **Build and deployment → Source** wähle **GitHub Actions**.
-3. Der Workflow **Publish idealo Warentest Ranking** veröffentlicht die Website nach einem erfolgreichen Datenerfassungslauf.
-4. Zum erneuten Veröffentlichen kann der Pages-Workflow im Tab **Actions** manuell gestartet werden.
+3. Nach einem erfolgreichen Datenerfassungslauf veröffentlicht der Workflow **Publish idealo Warentest Ranking** die Website.
+4. Eine erneute Veröffentlichung lässt sich über **Actions → Publish idealo Warentest Ranking → Run workflow** starten.
 
 Der Datenerfassungs-Workflow fordert `contents: write` an, damit er `data/ranking.json` committen kann. Der Pages-Workflow fordert `pages: write` und `id-token: write` an.
+
+## Ranking-Logik
+
+- Vier Suchbegriffe: Kopfhörer, Bluetooth-Kopfhörer, In-Ear-Kopfhörer und Over-Ear-Kopfhörer.
+- Maximal 20 Produktlinks je Suchbegriff, insgesamt maximal 80 verschiedene Produktseiten.
+- Es werden nur Produkte mit einem eindeutig erkannten Stiftung-Warentest-Eintrag berücksichtigt.
+- Die Note wird nicht mit der allgemeinen idealo-Durchschnittsnote der Testberichte verwechselt.
+- Sortierung: beste Stiftung-Warentest-Note zuerst (1,0 ist besser als 2,0), danach günstigerer Preis.
+- Nach erfolgreichem Lauf wird `data/ranking.json` aktualisiert.
 
 ## Einstellungen
 
@@ -42,18 +48,6 @@ npx playwright install chromium
 npm test
 npm run update-ranking
 ```
-
-Für einen kleinen lokalen Testlauf:
-
-```bash
-MAX_PRODUCTS=8 MAX_PRODUCTS_PER_QUERY=2 REQUEST_DELAY_MS=2000 npm run update-ranking
-```
-
-## Wichtiger Freigabe- und Betriebs-Hinweis
-
-Automatisiertes Auslesen nur in einer Umgebung einsetzen, in der diese Nutzung ausdrücklich freigegeben ist. Das Projekt ist ein technischer Prototyp für autorisierte Entwicklungs-/Testzwecke. Es umgeht keine Logins, Captchas, Zugriffssperren oder sonstigen Schutzmaßnahmen. Bei HTTP 403, HTTP 429 oder einer erkannten Zugriffskontrolle bricht der Lauf ab und überschreibt die vorhandene Rangliste nicht.
-
-GitHub Actions läuft auf Infrastruktur von GitHub, nicht innerhalb des idealo-Unternehmensnetzes. Vor einem internen Einsatz muss geprüft werden, ob ein externer Runner und die Ablage der Daten in diesem öffentlichen Repository erlaubt sind. Für interne oder vertrauliche Daten sollte ein freigegebener Self-hosted Runner und ein privates Repository verwendet werden.
 
 ## Dateistruktur
 
