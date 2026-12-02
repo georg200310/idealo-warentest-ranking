@@ -95,7 +95,7 @@
           scrapedAt: new Date().toISOString()
         };
 
-        const stored = await chrome.storage.local.get({ products: [] });
+        const stored = await storageApi.local.get({ products: [] });
         const products = Array.isArray(stored.products) ? stored.products : [];
         const existingIndex = products.findIndex(item => item.url === product.url);
 
@@ -107,7 +107,7 @@
           (a.price ?? Number.POSITIVE_INFINITY) - (b.price ?? Number.POSITIVE_INFINITY)
         );
 
-        await chrome.storage.local.set({ products });
+        await storageApi.local.set({ products });
         button.textContent = '✓ Gespeichert – ' + rating.gradeText;
         button.style.background = '#17633b';
       } catch (error) {
