@@ -42,7 +42,7 @@ jobs:
 
       - name: Datensatz prüfen
         run: |
-          node -e "const fs=require('node:fs'); const d=JSON.parse(fs.readFileSync('data/ranking.json','utf8')); if(!Array.isArray(d.products)||!d.products.length) throw new Error('ranking.json ohne Produkte'); for(const p of d.products){ if(!(p.warentest&&p.warentest.grade>=1&&p.warentest.grade<=6)) throw new Error('Produkt ohne Stiftung-Note: '+p.name); } console.log(d.products.length+' Produkte mit Stiftung-Warentest-Note');"
+          node -e "const fs=require('node:fs'); const d=JSON.parse(fs.readFileSync('data/ranking.json','utf8')); if(!Array.isArray(d.products)||d.products.length!==308) throw new Error('ranking.json muss alle 308 test.de-Modelle enthalten'); let graded=0; for(const p of d.products){ if(p.warentest==null){ if(p.url!==null) throw new Error('idealo-Link ohne Note: '+p.name); continue; } if(!(p.warentest.grade>=1&&p.warentest.grade<=6)) throw new Error('Ungültige Stiftung-Note: '+p.name); if(!p.url) throw new Error('idealo-Link fehlt: '+p.name); graded++; } if(graded!==d.gradedCount) throw new Error('gradedCount passt nicht: '+graded); console.log(d.products.length+' Modelle, '+graded+' mit öffentlicher Note');"
 
       - name: Parser-Tests ausführen
         run: npm test
