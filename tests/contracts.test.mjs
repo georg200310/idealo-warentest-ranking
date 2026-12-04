@@ -24,7 +24,7 @@ test('Datensatz enthält alle 308 test.de-Modelle und nur öffentliche Noten', a
   assert.equal(data.products.length, 308, 'test.de-Tabelle hat 308 Modelle');
   assert.equal(data.productCount, data.products.length);
   assert.equal(data.testdeCount, 308);
-  assert.equal(data.gradedCount, 20, '20 Noten sind öffentlich belegt');
+  assert.equal(data.gradedCount, 181, '181 Noten sind öffentlich belegt');
   assert.match(data.source, /test\.de/);
 
   const ids = new Set();
@@ -53,7 +53,7 @@ test('Datensatz enthält alle 308 test.de-Modelle und nur öffentliche Noten', a
       assert.equal(product.url, null, `idealo-Link ohne Note bei ${product.name}`);
     }
   }
-  assert.equal(graded, 20);
+  assert.equal(graded, 181);
 });
 
 test('Statische Seite lädt Stile und Skript aus eigenen Dateien', async () => {

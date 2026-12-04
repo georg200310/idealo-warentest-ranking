@@ -1,6 +1,6 @@
 # Kopfhörer-Check – 308 Modelle aus dem test.de-Test
 
-Eine App, die **alle 308 Kopfhörer aus der öffentlichen test.de-Tabelle** durchsuchbar macht: Name, Marke, Bauform, ANC, Gewicht, Preis, Testprogramm und Produktbild. Bei **20 Modellen** ist zusätzlich die Stiftung-Warentest-Note öffentlich belegt und wird angezeigt. Bei den übrigen 288 Modellen ist die Note auf test.de nur mit kostenpflichtigem Zugang sichtbar – sie wird **nicht geschätzt**.
+Eine App, die **alle 308 Kopfhörer aus der öffentlichen test.de-Tabelle** durchsuchbar macht: Name, Marke, Bauform, ANC, Gewicht, Preis, Testprogramm und Produktbild. Bei **181 Modellen** ist zusätzlich die Stiftung-Warentest-Note öffentlich belegt und wird angezeigt. Bei den übrigen 127 Modellen ist die Note auf test.de nur mit kostenpflichtigem Zugang sichtbar – sie wird **nicht geschätzt**.
 
 Die Website läuft ohne Build-Schritt. Ein kleiner Node-Server liefert sie aus und kann zusätzlich einen idealo-Produktlink live nachschlagen.
 
@@ -22,18 +22,18 @@ npm run check  # Syntaxprüfung aller Skripte und der Erweiterung
 ## Was die App kann
 
 - **Alle 308 Modelle** der test.de-Tabelle als Karten mit Preis, Bauform, ANC, Veröffentlichungsdatum, Testprogramm, Bild und Link zur test.de-Detailseite.
-- **20 öffentliche Stiftung-Warentest-Noten** aus idealo-Testeinträgen, inklusive Fazit, Testdatum und idealo-Bestpreis. Nur diese Modelle bekommen eine Platznummer.
-- **Suche und Filter** nach Modell, Marke, Testprogramm, Bauform, Note und Maximalpreis; Sortierung nach Note, Preis, Veröffentlichung oder Name. Der Filter **„Ohne öffentliche Note“** zeigt die 288 Modelle ohne sichtbare Note.
+- **181 öffentliche Stiftung-Warentest-Noten** aus idealo-Testeinträgen, inklusive Fazit und Testdatum sowie – soweit erfasst – idealo-Bestpreis. Nur diese Modelle bekommen eine Platznummer.
+- **Suche und Filter** nach Modell, Marke, Testprogramm, Bauform, Note und Maximalpreis; Sortierung nach Note, Preis, Veröffentlichung oder Name. Der Filter **„Ohne öffentliche Note“** zeigt die 127 Modelle ohne sichtbare Note.
 - **Detailansicht** mit öffentlichen test.de-Produktdaten, Preisquelle, Note (falls vorhanden) und einem klaren Hinweis, wenn die Note nicht öffentlich ist.
 - **CSV-Export** der aktuell gefilterten Auswahl inklusive Note, Preisquelle, Testprogramm und beiden Links.
 - **Live-Abruf**: idealo-Produktlink einfügen, der Server liest die Seite und gibt die Stiftung-Warentest-Note zurück.
 - **Datenstand** und Quellenhinweis direkt in der App.
 
-**Kein vollständiges Notenranking:** Die 308 Modelle sind vollständig, die Noten nicht. 20 Noten sind öffentlich belegt; 288 Noten liegen hinter der test.de-Zugangsschranke. Die App zeigt dort „Note nicht öffentlich“ statt einer erfundenen Zahl.
+**Kein vollständiges Notenranking:** Die 308 Modelle sind vollständig, die Noten nicht. 181 Noten sind öffentlich belegt; 127 Noten liegen hinter der test.de-Zugangsschranke. Die App zeigt dort „Note nicht öffentlich“ statt einer erfundenen Zahl.
 
 ## Daten
 
-`data/ranking.json` enthält den aktuellen Datensatz: **308 Modelle**, erfasst am **4. Dezember 2026**, davon **20 mit öffentlicher Note**. Beispiele:
+`data/ranking.json` enthält den aktuellen Datensatz: **308 Modelle**, erfasst am **4. Dezember 2026**, davon **181 mit öffentlicher Note**. Beispiele:
 
 | Modell | Stiftung Warentest | Veröffentlichung | Preis | Quelle |
 | --- | --- | --- | --- | --- |
@@ -44,7 +44,7 @@ npm run check  # Syntaxprüfung aller Skripte und der Erweiterung
 | Apple AirPods 4 | gut (2,3) | 04.12.2024 | 108,90 € | idealo |
 | Adidas Z.N.E. 01 | nicht öffentlich | 06.10.2022 | 68,00 € | test.de |
 
-Die 308 Namen, Preise, Bilder und Detailseiten stammen aus der öffentlichen test.de-Tabelle „Bluetooth-Kopfhörer-Test“ und ihren Detailseiten. Die Produktbilder liegen als WebP-Thumbnails unter `assets/testde/`. Die 20 Noten und Fazits stammen aus öffentlich sichtbaren Stiftung-Warentest-Einträgen auf idealo; dort, wo idealo einen Bestpreis liefert, wird dieser statt des test.de-Durchschnittspreises angezeigt.
+Die 308 Namen, Preise, Bilder und Detailseiten stammen aus der öffentlichen test.de-Tabelle „Bluetooth-Kopfhörer-Test“ und ihren Detailseiten. Die Produktbilder liegen als WebP-Thumbnails unter `assets/testde/`. Die 181 Noten und Fazits stammen aus öffentlich sichtbaren Stiftung-Warentest-Einträgen auf idealo. Bei den 20 zuerst erfassten Modellen wird der erfasste idealo-Bestpreis angezeigt; bei den später ergänzten Noten bleibt der test.de-Durchschnittspreis stehen. Die zusätzlichen 161 Noten wurden über die öffentliche idealo-Suche und die jeweiligen Produktseiten gefunden; unsichere Varianten wurden nicht übernommen.
 
 test.de nennt seinen Preis „Mittlerer Onlinepreis“ und bezieht ihn von Geizhals – es ist **kein idealo-Bestpreis**. Deshalb steht an jeder Karte die Preisquelle.
 
@@ -62,7 +62,7 @@ Die 308 test.de-Modelle sind der feste Rahmen. Neue öffentliche Noten können �
    npm run collect -- --json ranking.json
    ```
 
-   Der Collector ergänzt neue Modelle und aktualisiert vorhandene, ohne den übrigen Datensatz zu ersetzen. Die 20 benoteten Modelle tragen ihre idealo-ID, sodass sie wiedergefunden werden.
+   Der Collector ergänzt neue Modelle und aktualisiert vorhandene, ohne den übrigen Datensatz zu ersetzen. Die benoteten Modelle tragen ihren idealo-Produktlink, sodass sie wiedergefunden werden.
 
 **2. Collector auf der Kommandozeile**
 
@@ -88,8 +88,8 @@ Die App ruft `GET /api/lookup?url=…` auf. Der Server prüft, dass es eine idea
 
 ## Grenzen und Ehrlichkeit
 
-- **288 Noten sind nicht öffentlich.** test.de verlangt für die vollständigen Testergebnisse einen kostenpflichtigen Zugang („Testergebnisse für 308 Kopfhörer freischalten“). Die App umgeht diese Schranke nicht und schätzt keine Noten. Nur 20 Noten sind über öffentliche idealo-Einträge belegt.
-- **test.de-Preise sind Durchschnittspreise.** Sie stammen von Geizhals und sind keine tagesaktuellen idealo-Bestpreise. Bei den 20 benoteten Modellen wird der erfasste idealo-Preis angezeigt; überall sonst der test.de-Durchschnittspreis.
+- **127 Noten sind nicht öffentlich.** test.de verlangt für die vollständigen Testergebnisse einen kostenpflichtigen Zugang („Testergebnisse für 308 Kopfhörer freischalten“). Die App umgeht diese Schranke nicht und schätzt keine Noten. Nur 181 Noten sind über öffentliche idealo-Einträge belegt.
+- **test.de-Preise sind Durchschnittspreise.** Sie stammen von Geizhals und sind keine tagesaktuellen idealo-Bestpreise. Bei den 20 zuerst erfassten Modellen wird der erfasste idealo-Preis angezeigt; bei den später ergänzten Noten und allen übrigen Modellen steht der test.de-Durchschnittspreis.
 - **idealo blockiert viele Server-Abrufe** mit HTTP 403 (Bot-Schutz). Der Live-Abruf funktioniert deshalb vor allem auf einem normalen Internetanschluss; in Rechenzentren und CI-Umgebungen antwortet idealo oft mit 403. Die App erklärt das im Browser, statt still zu scheitern.
 - **Der Live-Abruf ist URL-basiert.** Die App sucht nicht nach Modellnamen und findet keine idealo-Seite selbst; sie liest eine Produktseite, deren Link eingefügt wird.
 - **Preise sind Momentaufnahmen.** Der Erfassungstag steht in jeder Datei (`retrievedAt`, `generatedAt`, `priceDate`). Vor dem Kauf die aktuelle Produktseite prüfen.
@@ -108,7 +108,7 @@ Die App ruft `GET /api/lookup?url=…` auf. Der Server prüft, dass es eine idea
 ├── server.mjs              # statischer Server + /api/products + /api/lookup
 ├── data/ranking.json       # Datensatz (308 Modelle, Stand 04.12.2026)
 ├── assets/testde/          # 308 Produktbilder von test.de (WebP)
-├── assets/products/        # ältere idealo-Thumbnails der 20 benoteten Modelle
+├── assets/products/        # ältere idealo-Thumbnails der zuerst erfassten 20 Modelle
 ├── scripts/
 │   ├── parser.mjs          # idealo-Parser (Testeinträge, Preis, Name, Produktdaten)
 │   ├── ui-model.mjs        # DOM-freie Darstellungslogik (Chips, Detailzeilen, Kennzahlen)
@@ -126,11 +126,11 @@ Die App ruft `GET /api/lookup?url=…` auf. Der Server prüft, dass es eine idea
   "source": "test.de – öffentliche Bluetooth-Kopfhörer-Tabelle; Stiftung-Warentest-Noten aus idealo, wo öffentlich sichtbar",
   "productCount": 308,
   "testdeCount": 308,
-  "gradedCount": 20,
+  "gradedCount": 181,
   "note": "Die Noten der übrigen Modelle sind auf test.de nur mit kostenpflichtigem Zugang sichtbar.",
   "products": [
     {
-      "id": "206509477",
+      "id": "ct-113-2023-ic21776-0398-00",
       "name": "WH-1000XM6",
       "brand": "Sony",
       "form": "Bügel",
@@ -206,7 +206,7 @@ Die App ruft `GET /api/lookup?url=…` auf. Der Server prüft, dass es eine idea
 }
 ```
 
-`warentest` ist `null`, wenn keine öffentliche Note vorliegt. `idealo` fehlt bei diesen Modellen; `url` ist dann ebenfalls `null`. `testde.detailUrl` führt immer zur öffentlichen test.de-Detailseite. Bei den 20 benoteten Modellen ist `id` die idealo-Produkt-ID, damit der Collector sie aktualisieren kann; die übrigen IDs sind aus dem test.de-Slug abgeleitet.
+`warentest` ist `null`, wenn keine öffentliche Note vorliegt. `idealo` fehlt bei diesen Modellen; `url` ist dann ebenfalls `null`. `testde.detailUrl` führt immer zur öffentlichen test.de-Detailseite. Bei den benoteten Modellen ist `url` der idealo-Produktlink; `id` bleibt die stabile test.de-ID.
 
 ## Veröffentlichen
 

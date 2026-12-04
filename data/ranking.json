@@ -3,8 +3,8 @@
   "source": "test.de – öffentliche Bluetooth-Kopfhörer-Tabelle; Stiftung-Warentest-Noten aus idealo, wo öffentlich sichtbar",
   "productCount": 308,
   "testdeCount": 308,
-  "gradedCount": 20,
-  "note": "Die Noten der übrigen Modelle sind auf test.de nur mit kostenpflichtigem Zugang sichtbar.",
+  "gradedCount": 181,
+  "note": "Die Noten der übrigen 127 Modelle sind auf test.de nur mit kostenpflichtigem Zugang sichtbar.",
   "products": [
     {
       "id": "ct-113-ic21776-0115-00",
@@ -42,7 +42,7 @@
       "batteryHours": null,
       "weightGrams": 12.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/205032206_-n5-hybrid-akg-acoustics.html",
       "image": "assets/testde/ct-113-2023-ic21776-0347-00.webp",
       "price": 106.0,
       "priceSource": "test.de",
@@ -57,7 +57,18 @@
         "available": true,
         "page": 1
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.8,
+        "gradeText": "gut (1,8)",
+        "label": "gut",
+        "date": "2025-04-08",
+        "dateText": "08.04.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Das AKG N5 Hybrid überzeugt mit gutem Klang und hervoragender Geräuschreduzierung. Es gibt zudem einen hohen Tragekomfort und eine einfache Handhabung. Die Leistung des Akkus und die Haltbarkeit sind ebenfalls einwandfrei.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/67ff543b8108bc2912690f8b"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -69,7 +80,7 @@
       "batteryHours": null,
       "weightGrams": 9.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201554991_-airpods-3-apple.html",
       "image": "assets/testde/ct-113-ic21776-0072-00.webp",
       "price": 137.0,
       "priceSource": "test.de",
@@ -84,7 +95,18 @@
         "available": true,
         "page": 1
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.1,
+        "gradeText": "gut (2,1)",
+        "label": "gut",
+        "date": "2022-01-28",
+        "dateText": "28.01.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die AirPods (3. Generation) klingen gut und sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort ist hoch und die Bedienung im Alltag klappt ohne größere Probleme. Allerdings ist die Anleitung unvollständig. Der Akku hält 6:45 Stunden durch, was ein guter Wert ist. Lobenswert ist zudem die Haltbarkeit.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/62160752154d593f960ca742"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -323,7 +345,7 @@
       "batteryHours": null,
       "weightGrams": 522.0,
       "bluetooth": null,
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202921628_-mm-100-audeze.html",
       "image": "assets/testde/ct-113-2024-kabel-ic21776-0276-00.webp",
       "price": 449.0,
       "priceSource": "test.de",
@@ -338,7 +360,18 @@
         "available": true,
         "page": 1
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 3.4,
+        "gradeText": "befriedigend (3,4)",
+        "label": "befriedigend",
+        "date": "2024-09-13",
+        "dateText": "13.09.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Audeze MM-100 klingt transparent und ausgewogen. Die Klangqualität wurde deshalb mit „sehr gut“ benotet. Der Tragekomfort und die Handhabung sind nur „befriedigend“. Die Verarbeitung ist gut, aber der Falltest wurde nicht bestanden.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/66f566acf3e984027cee0d66"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -350,7 +383,7 @@
       "batteryHours": null,
       "weightGrams": 9.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204724832_-ath-cks30tw-plus-audio-technica.html",
       "image": "assets/testde/ct-113-2023-ic21776-0313-00.webp",
       "price": 79.0,
       "priceSource": "test.de",
@@ -365,7 +398,18 @@
         "available": true,
         "page": 1
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.2,
+        "gradeText": "gut (2,2)",
+        "label": "gut",
+        "date": "2024-12-04",
+        "dateText": "04.12.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die InEars klingen gut, sie sind unempfindlich gegenüber Störeinflüsse und unterdrücken prima Umgebungsgeräusche. Der Tragekomfort im Alltag ist hoch, sogar bei Bewegungen, und die Bedienung klappt einwandfrei. Die Akkulaufzeit beträgt 7:15 Stunden was ein mittelmäßiger Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/676040216545e2610cc6d995"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -512,7 +556,7 @@
       "batteryHours": null,
       "weightGrams": 256.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204449097_-ath-s300bt-audio-technica.html",
       "image": "assets/testde/ct-113-2023-ic21776-0291-00.webp",
       "price": 95.0,
       "priceSource": "test.de",
@@ -527,7 +571,18 @@
         "available": true,
         "page": 1
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.1,
+        "gradeText": "gut (2,1)",
+        "label": "gut",
+        "date": "2024-12-04",
+        "dateText": "04.12.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Klang ist gut und das ANC macht einen starken Eindruck. Der Tragekomfort und die Bedienung im Alltag sind einwandfrei. Der Akku hält beeindruckende 52 Stunden durch.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/676040226545e2610cc6d9bb"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -539,7 +594,7 @@
       "batteryHours": null,
       "weightGrams": 10.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201779153_-ath-sq1tw-audio-technica.html",
       "image": "assets/testde/ct-113-ic21776-0102-00.webp",
       "price": 70.0,
       "priceSource": "test.de",
@@ -554,7 +609,18 @@
         "available": true,
         "page": 1
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.1,
+        "gradeText": "gut (2,1)",
+        "label": "gut",
+        "date": "2022-06-29",
+        "dateText": "29.06.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist gut und die Kopfhörer sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort ist stets einwandfrei und die Handhabung geht in Ordnung. Für die Nutzung als Headset gibt es bessere Alternativen. Die Akkulaufzeit beträgt 6:45 Stunden, was ein mittelmäßiger Wert ist. Kritische Inhaltsstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/630612996641e07d08b446b6"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -566,7 +632,7 @@
       "batteryHours": null,
       "weightGrams": 9.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203917729_-ath-twx7-audio-technica.html",
       "image": "assets/testde/ct-113-2023-ic21776-0257-00.webp",
       "price": 169.0,
       "priceSource": "test.de",
@@ -581,7 +647,18 @@
         "available": true,
         "page": 1
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.3,
+        "gradeText": "gut (2,3)",
+        "label": "gut",
+        "date": "2024-06-19",
+        "dateText": "19.06.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die InEars klingen gut, sie bieten eine starke Geräuschunterdrückung und sie sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort im Alltag ist hoch, sogar bei Bewegungen, und die Bedienung klappt ohne Probleme. Der Akku hält 5:15 Stunden, was ein magerer Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/66797f02994c0b64c874ad5c"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -593,7 +670,7 @@
       "batteryHours": null,
       "weightGrams": 11.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202202217_-ath-twx9-audio-technica.html",
       "image": "assets/testde/ct-113-ic21776-0170-00.webp",
       "price": 269.0,
       "priceSource": "test.de",
@@ -608,7 +685,18 @@
         "available": false,
         "page": 1
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.2,
+        "gradeText": "gut (2,2)",
+        "label": "gut",
+        "date": "2023-05-15",
+        "dateText": "15.05.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die InEars klingen gut und sie sind unempfindlich gegenüber Störeinflüsse. Das ANC macht aber nur einen mittelmäßigen Job. Der Tragekomfort ist stets hoch und die Bedienung klappt ohne Probleme. Der Akku hält 5:15 Stunden durch, was ein durchschnittlicher Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/64675848507a3f66291df059"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -620,7 +708,7 @@
       "batteryHours": null,
       "weightGrams": 266.0,
       "bluetooth": null,
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201651143_-ath-wp900-audio-technica.html",
       "image": "assets/testde/ct-113-2024-kabel-ic21776-0258-00.webp",
       "price": 599.0,
       "priceSource": "test.de",
@@ -635,7 +723,18 @@
         "available": true,
         "page": 1
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.7,
+        "gradeText": "befriedigend (2,7)",
+        "label": "befriedigend",
+        "date": "2024-09-13",
+        "dateText": "13.09.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Klang ist dynamisch, lebhaft und ausgewogen und wurde deshalb mit „sehr gut“ bewertet. Die Verarbeitung, der Tragekomfort und die Bedienung kommen ebenfalls gut an. Der Falltest wurde aber nicht bestanden. Schadstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/66f566acf3e984027cee0d60"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -728,7 +827,7 @@
       "batteryHours": null,
       "weightGrams": 287.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201411683_-beoplay-hx-bang-olufsen.html",
       "image": "assets/testde/ct-113-ic21776-0024-00.webp",
       "price": 599.0,
       "priceSource": "test.de",
@@ -743,7 +842,18 @@
         "available": false,
         "page": 2
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.1,
+        "gradeText": "gut (2,1)",
+        "label": "gut",
+        "date": "2021-10-08",
+        "dateText": "08.10.2021",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Beoplay HX macht klanglich einen starken Eindruck. Auch die aktive Geräuschunterdrückung kann überzeugen. Der Tragekomfort ist hoch, allerdings solltest Du damit kein Sport machen. Die Akkulaufzeit von 44:45 Stunden liegt im grünen Bereich. Die Haltbarkeit ist ebenfalls lobenswert, genauso wie der Verzicht auf bedenkliche Inhaltsstoffe.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6170171e8837ba28b7d8ca1d"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -755,7 +865,7 @@
       "batteryHours": null,
       "weightGrams": 11.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201815446_-fit-pro-beats-by-dr-dre.html",
       "image": "assets/testde/ct-113-ic21776-0090-00.webp",
       "price": 188.0,
       "priceSource": "test.de",
@@ -770,7 +880,18 @@
         "available": true,
         "page": 2
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.1,
+        "gradeText": "gut (2,1)",
+        "label": "gut",
+        "date": "2022-06-29",
+        "dateText": "29.06.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Mit „gut“ wurden die Klangqualität, der Tragekomfort und die aktive Geräuschunterdrückung bewertet. Die Akkulaufzeit von 7:15 Stunden liegt ebenfalls im grünen Bereich. Als Headset machen die InEars einen mäßigen Job. An der Haltbarkeit und den Inhaltsstoffen gab es nichts auszusetzen. Verbesserungsbedarf besteht lediglich bei den Gebrauchsinformationen.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/630612996641e07d08b446b8"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -782,7 +903,7 @@
       "batteryHours": null,
       "weightGrams": 18.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/200786502_-beats-flex-beats-by-dr-dre.html",
       "image": "assets/testde/ct-113-ic21776-0002-00.webp",
       "price": 80.0,
       "priceSource": "test.de",
@@ -797,7 +918,18 @@
         "available": true,
         "page": 2
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.3,
+        "gradeText": "gut (2,3)",
+        "label": "gut",
+        "date": "2021-10-08",
+        "dateText": "08.10.2021",
+        "tester": "Stiftung Warentest online und in der Ausgabe 11/2021",
+        "verdict": "Die Beats-Kopfhörer klingen ordentlich, mehr nicht. Der Tragekomfort im Alltag ist gut und die Bedienung klappt ohne größere Probleme. Allerdings sollte der Hersteller die Gebrauchsanleitung überarbeiten. Die Akkulaufzeit von 11,5 Stunden liegt im grünen Bereich. Auch an der Haltbarkeit und den Inhaltsstoffen gibt es nichts auszusetzen.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6170171e8837ba28b7d8c9ff"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -809,7 +941,7 @@
       "batteryHours": null,
       "weightGrams": 12.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/208018487_-powerbeats-fit-beats-by-dr-dre.html",
       "image": "assets/testde/ct-113-2023-ic21776-0424-00.webp",
       "price": 202.0,
       "priceSource": "test.de",
@@ -824,7 +956,18 @@
         "available": true,
         "page": 2
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.9,
+        "gradeText": "gut (1,9)",
+        "label": "gut",
+        "date": "2026-01-28",
+        "dateText": "28.01.2026",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Kopfhörer liefern einen guten Klang und sie bieten eine starke Geräuschunterdrückung. Ihr Tragekomfort ist hoch, auch beim Sport, und die Bedienung gelingt ohne Probleme. Der Akku hält 7:45 Stunden durch, was ein guter Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/69fb363667c9451b9b78f278"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -836,7 +979,7 @@
       "batteryHours": null,
       "weightGrams": 17.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/205918055_-powerbeats-pro-2-beats-by-dr-dre.html",
       "image": "assets/testde/ct-113-2023-ic21776-0371-00.webp",
       "price": 259.0,
       "priceSource": "test.de",
@@ -851,7 +994,18 @@
         "available": true,
         "page": 2
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.8,
+        "gradeText": "gut (1,8)",
+        "label": "gut",
+        "date": "2025-07-01",
+        "dateText": "01.07.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Powerbeats Pro 2 klingen gut, sie bieten eine starke Geräuschunterdrückung und sie sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort im Alltag ist hoch, sogar bei Bewegungen, und die Bedienung klappt ohne Probleme. Der Akku hält 10 Stunden, was ein guter Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/687f34dcd5f5c27f900cf76b"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -863,7 +1017,7 @@
       "batteryHours": null,
       "weightGrams": 216.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204257947_-solo-4-beats-by-dr-dre.html",
       "image": "assets/testde/ct-113-2023-ic21776-0296-00.webp",
       "price": 160.0,
       "priceSource": "test.de",
@@ -878,7 +1032,18 @@
         "available": true,
         "page": 2
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.9,
+        "gradeText": "gut (1,9)",
+        "label": "gut",
+        "date": "2024-12-04",
+        "dateText": "04.12.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Beats Solo 4 klingt gut und ist unempfindlich gegenüber Störeinflüsse. Sein Tragekomfort und seine Bedienung sind überzeugend. Er eignet sich auch prima als Headset. Der Akku hält 80 Stunden durch, was ein hervorragender Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/676040226545e2610cc6d9bd"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -890,7 +1055,7 @@
       "batteryHours": null,
       "weightGrams": 11.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204428028_-solo-buds-beats-by-dr-dre.html",
       "image": "assets/testde/ct-113-2023-ic21776-0295-00.webp",
       "price": 90.0,
       "priceSource": "test.de",
@@ -905,7 +1070,18 @@
         "available": true,
         "page": 2
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2,
+        "gradeText": "gut (2,0)",
+        "label": "gut",
+        "date": "2024-12-04",
+        "dateText": "04.12.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Beats Solo Buds klingen gut und sind unempfindlich gegenüber Störeinflüsse. Außerdem sitzen sie gut und lassen sich einfach handhaben. Der Akku hält 18,5 Stunden durch, was ein guter Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/676040216545e2610cc6d997"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -917,7 +1093,7 @@
       "batteryHours": null,
       "weightGrams": 10.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201417138_-studio-buds-beats-by-dr-dre.html",
       "image": "assets/testde/ct-113-ic21776-0035-00.webp",
       "price": 176.0,
       "priceSource": "test.de",
@@ -932,7 +1108,18 @@
         "available": true,
         "page": 2
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.7,
+        "gradeText": "befriedigend (2,7)",
+        "label": "befriedigend",
+        "date": "2022-01-10",
+        "dateText": "10.01.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Beats Studio Buds klingen ordentlich und bieten eine gute Geräuschunterdrückung. Der Tragekomfort ist hoch, sogar bei Bewegungen. Außerdem lassen sich die Buds auch prima als Headset nutzen. Der Akku hält 5 Stunden durch, was ein mäßiger Wert ist. Die Haltbarkeit macht einen guten Eindruck und bedenkliche Inhaltsstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/61f0163185fbbe019a12dffb"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -944,7 +1131,7 @@
       "batteryHours": null,
       "weightGrams": 11.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202918111_-studio-buds-beats-by-dr-dre.html",
       "image": "assets/testde/ct-113-2023-ic21776-0203-00.webp",
       "price": 176.0,
       "priceSource": "test.de",
@@ -959,7 +1146,18 @@
         "available": true,
         "page": 2
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.8,
+        "gradeText": "gut (1,8)",
+        "label": "gut",
+        "date": "2023-10-20",
+        "dateText": "20.10.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die InEars klingen gut und sie bietet eine einwandfrei aktive Geräuschunterdrückung. Der Tragekomfort im Alltag ist hoch und die Bedienung klappt ohne Probleme. Nur bei der Bedienungsanleitung gibt es Verbesserungsbedarf. Der Akku hält 8:15 Stunden durch, was ein guter Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/653660cc26f8812316b3bb2c"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -998,7 +1196,7 @@
       "batteryHours": null,
       "weightGrams": 11.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/205127175_-amiron-100-beyerdynamic.html",
       "image": "assets/testde/ct-113-2023-ic21776-0373-00.webp",
       "price": 118.0,
       "priceSource": "test.de",
@@ -1013,7 +1211,18 @@
         "available": true,
         "page": 2
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.9,
+        "gradeText": "gut (1,9)",
+        "label": "gut",
+        "date": "2025-07-01",
+        "dateText": "01.07.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität und die aktive Geräuschunterdrückung wurden mit „gut“ benotet. Der Tragekomfort ist stets einwandfrei und auch die Bedienung klappt problemlos. Die Akkulaufzeit beträgt 5:45 Stunden, was ein guter Wert ist. Schadstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/687f34dcd5f5c27f900cf76d"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -1079,7 +1288,7 @@
       "batteryHours": null,
       "weightGrams": 228.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/207112764_-aventho-100-beyerdynamic.html",
       "image": "assets/testde/ct-113-2023-ic21776-0408-00.webp",
       "price": 150.0,
       "priceSource": "test.de",
@@ -1094,7 +1303,18 @@
         "available": true,
         "page": 2
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2,
+        "gradeText": "gut (2,0)",
+        "label": "gut",
+        "date": "2026-01-08",
+        "dateText": "08.01.2026",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist gut und auch die aktive Geräuschunterdrückung kann überzeugen. Die Bedienung klappt einwandfrei, aber beim Tragekomfort gibt es noch etwas Verbesserungsbedarf. Die Akkulaufzeit beträgt 44 Stunden, was ein hervorragender Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6971efa60cdac26f07b69212"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -1160,7 +1380,7 @@
       "batteryHours": null,
       "weightGrams": 385.0,
       "bluetooth": null,
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/200768690_-t5-3-generation-beyerdynamic.html",
       "image": "assets/testde/ct-113-2024-kabel-ic21776-0259-00.webp",
       "price": 799.0,
       "priceSource": "test.de",
@@ -1175,7 +1395,18 @@
         "available": true,
         "page": 2
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.8,
+        "gradeText": "gut (1,8)",
+        "label": "gut",
+        "date": "2024-09-13",
+        "dateText": "13.09.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist sehr gut, auch wenn diese nicht ganz ausgewogen ist. Der Tragekomfort ist einwandfrei und die Bedienung geht in Ordnung. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/66f566acf3e984027cee0d5a"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -1214,7 +1445,7 @@
       "batteryHours": null,
       "weightGrams": 12.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204844489_-quietcomfort-earbuds-2nd-generation-bose.html",
       "image": "assets/testde/ct-113-2023-ic21776-0333-00.webp",
       "price": 160.0,
       "priceSource": "test.de",
@@ -1229,7 +1460,18 @@
         "available": true,
         "page": 3
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.7,
+        "gradeText": "gut (1,7)",
+        "label": "gut",
+        "date": "2025-02-04",
+        "dateText": "04.02.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Fazit: Der Klang ist gut und das ANC macht einen starken Eindruck. Der Tragekomfort und die Bedienung im Alltag sind einwandfrei. Der Akku hält 8:45 Stunden durch, was ein guter Wert ist.",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/67bdd04fb71744763e64c063",
+        "history": [],
+        "source": "idealo"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -1268,7 +1510,7 @@
       "batteryHours": null,
       "weightGrams": 14.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203265229_-quietcomfort-ultra-earbuds-bose.html",
       "image": "assets/testde/ct-113-2023-ic21776-0232-00.webp",
       "price": 226.0,
       "priceSource": "test.de",
@@ -1283,7 +1525,18 @@
         "available": true,
         "page": 3
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.8,
+        "gradeText": "gut (1,8)",
+        "label": "gut",
+        "date": "2024-02-06",
+        "dateText": "06.02.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die InEars klingen sehr gut und sie bietet eine einwandfrei aktive Geräuschunterdrückung. Der Tragekomfort im Alltag ist hoch, sogar bei Bewegungen, und die Bedienung klappt ohne Probleme. Der Akku hält 6:30 Stunden, was ein mittelmäßiger Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/65fc4f1b0e10316925de427a"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -1449,7 +1702,7 @@
       "batteryHours": null,
       "weightGrams": 13.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202292589_-pi5-s2-bowers-wilkins.html",
       "image": "assets/testde/ct-113-2023-ic21776-0179-00.webp",
       "price": 233.0,
       "priceSource": "test.de",
@@ -1464,7 +1717,18 @@
         "available": true,
         "page": 3
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.9,
+        "gradeText": "befriedigend (2,9)",
+        "label": "befriedigend",
+        "date": "2023-08-02",
+        "dateText": "02.08.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Auf der Pro-Seite stehen die hohe Klangqualität und das starke ANC. Die InEars sind zudem unempfindlich gegenüber Störeinflüsse. Der Tragekomfort ist stets einwandfrei und Die Bedienung gelingt ohne Probleme. Die Akkulaufzeit liegt bei nur 4 Stunden und ist somit nicht konkurrenzfähig. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/64e88d07b2ef3a51203a765f"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -1476,7 +1740,7 @@
       "batteryHours": null,
       "weightGrams": 14.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204872072_-pi6-bowers-wilkins.html",
       "image": "assets/testde/ct-113-2023-ic21776-0330-00.webp",
       "price": 202.0,
       "priceSource": "test.de",
@@ -1491,7 +1755,18 @@
         "available": true,
         "page": 3
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.2,
+        "gradeText": "gut (2,2)",
+        "label": "gut",
+        "date": "2025-02-04",
+        "dateText": "04.02.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität und die Geräuschunterdrückung wurden mit „gut“ benotet. Die Bedienung ist einfach und der Tragekomfort ist ebenfalls einwandfrei. Die Akkulaufzeit beträgt 6:45 Stunden, was ein mäßiger Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/67bdd04fb71744763e64c065"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -1503,7 +1778,7 @@
       "batteryHours": null,
       "weightGrams": 14.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202292585_-pi7-s2-bowers-wilkins.html",
       "image": "assets/testde/ct-113-2023-ic21776-0180-00.webp",
       "price": 399.0,
       "priceSource": "test.de",
@@ -1518,7 +1793,18 @@
         "available": true,
         "page": 3
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.8,
+        "gradeText": "befriedigend (2,8)",
+        "label": "befriedigend",
+        "date": "2023-08-02",
+        "dateText": "02.08.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist gut, das ANC arbeitet äußerst effektiv und die InEars sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort ist im Alltag und beim Sport hoch. Die Bedienung funktioniert ohne Probleme. Die Akkulaufzeit liegt bei nur 3:45 Stunden und ist somit nicht konkurrenzfähig. Kritische Inhaltsstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/64e88d07b2ef3a51203a765d"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -1715,7 +2001,7 @@
       "batteryHours": null,
       "weightGrams": 9.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/206793105_-ah-c500w-denon.html",
       "image": "assets/testde/ct-113-2023-ic21776-0378-00.webp",
       "price": 90.0,
       "priceSource": "test.de",
@@ -1730,7 +2016,18 @@
         "available": false,
         "page": 3
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 3.1,
+        "gradeText": "befriedigend (3,1)",
+        "label": "befriedigend",
+        "date": "2025-09-26",
+        "dateText": "26.09.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist gut, aber der Tragekomfort ist mäßig. Die Akkulaufzeit beträgt 6:15 Stunden, was ebenfalls ein mittelmäßiger Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6902194b45db616e1a51aa25"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -1769,7 +2066,7 @@
       "batteryHours": null,
       "weightGrams": 10.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/206296770_-ah-c840ncw-denon.html",
       "image": "assets/testde/ct-113-2023-ic21776-0379-00.webp",
       "price": 174.0,
       "priceSource": "test.de",
@@ -1784,7 +2081,18 @@
         "available": false,
         "page": 3
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.1,
+        "gradeText": "gut (2,1)",
+        "label": "gut",
+        "date": "2025-09-26",
+        "dateText": "26.09.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Klang ist gut und das ANC macht einen starken Eindruck. Der Tragekomfort und die Bedienung im Alltag sind einwandfrei. Der Akku hält 7:15 Stunden durch, was ein mäßiger Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6902194b45db616e1a51aa27"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -1796,7 +2104,7 @@
       "batteryHours": null,
       "weightGrams": 438.0,
       "bluetooth": null,
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/6184612_-ah-d5200-denon.html",
       "image": "assets/testde/ct-113-2024-kabel-ic21776-0260-00.webp",
       "price": 563.0,
       "priceSource": "test.de",
@@ -1811,7 +2119,18 @@
         "available": true,
         "page": 4
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.5,
+        "gradeText": "sehr gut (1,5)",
+        "label": "sehr gut",
+        "date": "2024-09-13",
+        "dateText": "13.09.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Kopfhörer klingt sehr gut, nur bei Rockmusik könnten die Bässe noch etwas stärker sein. Die Verarbeitung, der Tragekomfort und die Bedienung sind ebenfalls lobenswert.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/66f566acf3e984027cee0d58"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -1823,7 +2142,7 @@
       "batteryHours": null,
       "weightGrams": 15.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204972421_-perl-denon.html",
       "image": "assets/testde/ct-113-2023-ic21776-0237-00.webp",
       "price": 90.0,
       "priceSource": "test.de",
@@ -1838,7 +2157,18 @@
         "available": true,
         "page": 4
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2,
+        "gradeText": "gut (2,0)",
+        "label": "gut",
+        "date": "2024-02-06",
+        "dateText": "06.02.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist gut und auch die aktive Geräuschunterdrückung kann überzeugen. Der Tragekomfort im Alltag ist hoch, sogar bei Bewegungen, und die Bedienung klappt einwandfrei. Die Akkulaufzeit beträgt 7:45 Stunden, was ein ordentlicher Wert ist, aber von einigen Konkurrenten getoppt wird.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/695bc140a56427102030ffdb"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -1850,7 +2180,7 @@
       "batteryHours": null,
       "weightGrams": 17.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204972416_-perl-pro-denon.html",
       "image": "assets/testde/ct-113-2023-ic21776-0245-00.webp",
       "price": 289.0,
       "priceSource": "test.de",
@@ -1865,7 +2195,18 @@
         "available": true,
         "page": 4
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.1,
+        "gradeText": "gut (2,1)",
+        "label": "gut",
+        "date": "2024-04-26",
+        "dateText": "26.04.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die InEars klingen gut, ihr ANC arbeitet hervorragend und sie sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort im Alltag ist hoch, sogar bei Bewegungen, und die Bedienung klappt ohne Probleme. Der Akku hält 7:30 Stunden, was ein mittelmäßiger Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/693abb832ad1ba4d42893c25"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -1877,7 +2218,7 @@
       "batteryHours": null,
       "weightGrams": 449.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204640692_-ontrac-dyson.html",
       "image": "assets/testde/ct-113-2023-ic21776-0310-00.webp",
       "price": 453.0,
       "priceSource": "test.de",
@@ -1892,7 +2233,18 @@
         "available": true,
         "page": 4
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.3,
+        "gradeText": "gut (2,3)",
+        "label": "gut",
+        "date": "2024-12-04",
+        "dateText": "04.12.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität und die Geräuschunterdrückung wurden mit „gut“ benotet. Die Bedienung ist einfach, der Tragekomfort könnte aber besser sein. Für Sport ist der Kopfhörer eine schlechte Wahl. Die Akkulaufzeit beträgt 52:45 Stunden, was ein guter Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/676040226545e2610cc6d9bf"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -1931,7 +2283,7 @@
       "batteryHours": null,
       "weightGrams": 12.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204152541_-fairbuds-fairphone.html",
       "image": "assets/testde/ct-113-2023-ic21776-0280-00.webp",
       "price": 145.0,
       "priceSource": "test.de",
@@ -1946,7 +2298,18 @@
         "available": false,
         "page": 4
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 3.3,
+        "gradeText": "befriedigend (3,3)",
+        "label": "befriedigend",
+        "date": "2024-11-05",
+        "dateText": "05.11.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Fairbuds liefern einen soliden Klang ab und das ANC macht einen starken Job. Die Bedienung und der Tragekomfort wurden mit „gut“ bewertet. Der Akku hält nur 4,5 Stunden durch.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/676040226545e2610cc6d9b1"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -1958,7 +2321,7 @@
       "batteryHours": null,
       "weightGrams": 330.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202847039_-fairbuds-xl-2023-fairphone.html",
       "image": "assets/testde/ct-113-2023-ic21776-0201-00.webp",
       "price": 239.0,
       "priceSource": "test.de",
@@ -1973,7 +2336,18 @@
         "available": true,
         "page": 4
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.3,
+        "gradeText": "gut (2,3)",
+        "label": "gut",
+        "date": "2023-10-20",
+        "dateText": "20.10.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Fairbuds XL liefert einen guten Sound und er besitzt eine effektive Geräuschunterdrückung. Allerdings ist er empfindlich gegenüber Störeinflüsse. Die Bedienung und der Tragekomfort sind einwandfrei. Die Akkulaufzeit beträgt stolze 36:15 Stunden. Kritische Inhaltsstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/653660cd26f8812316b3bb38"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -2012,7 +2386,7 @@
       "batteryHours": null,
       "weightGrams": 527.0,
       "bluetooth": null,
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203905354_-ft5-fiio.html",
       "image": "assets/testde/ct-113-2024-kabel-ic21776-0274-00.webp",
       "price": 486.0,
       "priceSource": "test.de",
@@ -2027,7 +2401,18 @@
         "available": true,
         "page": 4
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 3.2,
+        "gradeText": "befriedigend (3,2)",
+        "label": "befriedigend",
+        "date": "2024-09-13",
+        "dateText": "13.09.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Fiio FT5 bietet eine sehr gute Klangqualität und er lässt sich prima handhaben. Der Tragekomfort könnte aber besser sein. Die Verarbeitung ist gut, aber der Falltest wurde nicht bestanden. Schadstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/66f566acf3e984027cee0d62"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -2174,7 +2559,7 @@
       "batteryHours": null,
       "weightGrams": 7.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203105035_-twins-3-fresh-n-rebel.html",
       "image": "assets/testde/ct-113-2023-ic21776-0194-00.webp",
       "price": 70.0,
       "priceSource": "test.de",
@@ -2189,7 +2574,18 @@
         "available": true,
         "page": 4
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 3.1,
+        "gradeText": "befriedigend (3,1)",
+        "label": "befriedigend",
+        "date": "2023-08-02",
+        "dateText": "02.08.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die InEars sitzen gut und lassen sich einfach handhaben. Die Klangqualität ist allerdings mager und es gibt diesbezüglich viele bessere Alternativen. Lobenswert ist hingegen die Akkulaufzeit von 6:15 Stunden.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/64e88d07b2ef3a51203a7661"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -2201,7 +2597,7 @@
       "batteryHours": null,
       "weightGrams": 7.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/206774158_-twins-breez-fresh-n-rebel.html",
       "image": "assets/testde/ct-113-2023-ic21776-0412-00.webp",
       "price": 27.99,
       "priceSource": "test.de",
@@ -2216,7 +2612,18 @@
         "available": true,
         "page": 4
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.2,
+        "gradeText": "gut (2,2)",
+        "label": "gut",
+        "date": "2026-01-28",
+        "dateText": "28.01.2026",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die InEars können in den Bereich Klangqualität, Bedienung, Tragekomfort und Sporttauglichkeit überzeugen. Der Akku hält 6:45 Stunden durch, was ein guter Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/69fb363667c9451b9b78f27c"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -2228,7 +2635,7 @@
       "batteryHours": null,
       "weightGrams": 10.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202804880_-twins-elite-fresh-n-rebel.html",
       "image": "assets/testde/ct-113-2023-ic21776-0204-00.webp",
       "price": 97.0,
       "priceSource": "test.de",
@@ -2243,7 +2650,18 @@
         "available": true,
         "page": 4
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2,
+        "gradeText": "gut (2,0)",
+        "label": "gut",
+        "date": "2023-10-20",
+        "dateText": "20.10.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Klang ist gut, das ANC arbeitet einwandfrei und die InEars sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort ist im Alltag und beim Sport hoch. Die Bedienung klappt ohne Probleme. Die Akkulaufzeit liegt bei 6 Stunden, was ein guter Wert ist. Schadstoffe spielen hier keine Rolle.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/653660cd26f8812316b3bb30"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -2255,7 +2673,7 @@
       "batteryHours": null,
       "weightGrams": 9.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203980989_-twins-fuse-fresh-n-rebel.html",
       "image": "assets/testde/ct-113-2023-ic21776-0285-00.webp",
       "price": 33.0,
       "priceSource": "test.de",
@@ -2270,7 +2688,18 @@
         "available": true,
         "page": 4
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.4,
+        "gradeText": "gut (2,4)",
+        "label": "gut",
+        "date": "2024-11-05",
+        "dateText": "05.11.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die InEars klingen gut und sie sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort ist hoch und die Bedienung klappt ohne größere Probleme. Die Akkulaufzeit beträgt 5:45 Stunden was ein solider Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/676040226545e2610cc6d9b3"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -2336,7 +2765,7 @@
       "batteryHours": null,
       "weightGrams": 10.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/207277974_-pixel-buds-2a-google.html",
       "image": "assets/testde/ct-113-2023-ic21776-0420-00.webp",
       "price": 125.0,
       "priceSource": "test.de",
@@ -2351,7 +2780,18 @@
         "available": true,
         "page": 5
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.8,
+        "gradeText": "gut (1,8)",
+        "label": "gut",
+        "date": "2026-01-28",
+        "dateText": "28.01.2026",
+        "tester": "Stiftung Warentest online",
+        "verdict": "In puncto Klangqualität, Tragekomfort und Bedienung können die Google Pixel Buds 2a überzeugen. Man kann sie auch prima als Headset nutzen. Die Akkulaufzeit liegt bei 8:15 Stunden, was ein guter Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/69fb363667c9451b9b78f27e"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -2363,7 +2803,7 @@
       "batteryHours": null,
       "weightGrams": 12.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202045650_-pixel-buds-pro-google.html",
       "image": "assets/testde/ct-113-ic21776-0154-00.webp",
       "price": 98.0,
       "priceSource": "test.de",
@@ -2378,7 +2818,18 @@
         "available": true,
         "page": 5
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.1,
+        "gradeText": "gut (2,1)",
+        "label": "gut",
+        "date": "2023-02-14",
+        "dateText": "14.02.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Pixel Buds Pro klingen gut, sie sind unempfindlich gegenüber Störeinflüsse und die aktive Geräuschunterdrückung arbeitet einwandfrei. Der Tragekomfort ist sehr hoch, auch bei Bewegungen. Die Bedienung klappt größtenteils ohne Probleme. Der Akku hält 7:15 Stunden durch, was ein guter Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/63f3365d507a3f66291dd4c3"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -2440,7 +2891,7 @@
       "batteryHours": null,
       "weightGrams": 9.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202013464_-spirit-pure-hama.html",
       "image": "assets/testde/ct-113-ic21776-0111-00.webp",
       "price": 46.0,
       "priceSource": "test.de",
@@ -2455,7 +2906,18 @@
         "available": true,
         "page": 5
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.1,
+        "gradeText": "gut (2,1)",
+        "label": "gut",
+        "date": "2022-10-06",
+        "dateText": "06.10.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist gut und die InEars sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort ist stets hoch und die Bedienung klappt einwandfrei. Die Akkulaufzeit beträgt 5,5 Stunden, was ein mäßiger Wert ist. Schadstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/644a6a71507a3f66291decb6"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -2467,7 +2929,7 @@
       "batteryHours": null,
       "weightGrams": 509.0,
       "bluetooth": null,
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202952906_-ananda-nano-hifiman.html",
       "image": "assets/testde/ct-113-2024-kabel-ic21776-0271-00.webp",
       "price": 329.0,
       "priceSource": "test.de",
@@ -2482,7 +2944,18 @@
         "available": true,
         "page": 5
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 3.3,
+        "gradeText": "befriedigend (3,3)",
+        "label": "befriedigend",
+        "date": "2024-09-13",
+        "dateText": "13.09.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Klang ist warm, lebhaft und räumlich und wurde insgesamt mit „sehr gut“ benotet. Die Bedienung und der Tragekomfort sind hingegen nur mittelmäßig. Den Falltest hat der Kopfhörer nicht bestanden. Problematische Inhaltsstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/66f566acf3e984027cee0d64"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -2548,7 +3021,7 @@
       "batteryHours": null,
       "weightGrams": 11.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202114741_-redemption-anc-2-the-house-of-marley.html",
       "image": "assets/testde/ct-113-ic21776-0135-00.webp",
       "price": 111.0,
       "priceSource": "test.de",
@@ -2563,7 +3036,18 @@
         "available": false,
         "page": 5
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.4,
+        "gradeText": "gut (2,4)",
+        "label": "gut",
+        "date": "2022-12-07",
+        "dateText": "07.12.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität wurde mit „gut“ bewertet, doch das ANC und der Schutz gegen Störeinflüsse ist nur mittelmäßig. Der Tragekomfort ist hoch und die Bedienung klappt ohne größere Probleme. Als Headset sind die Redemption gut geeignet. Die Akkulaufzeit beträgt 6 Stunden was ein ordentlich Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/63988e311d87312f405465b2"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -2575,7 +3059,7 @@
       "batteryHours": null,
       "weightGrams": 18.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/206039559_-freearc-huawei.html",
       "image": "assets/testde/ct-113-2023-ic21776-0376-00.webp",
       "price": 75.0,
       "priceSource": "test.de",
@@ -2590,7 +3074,18 @@
         "available": true,
         "page": 5
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.5,
+        "gradeText": "gut (2,5)",
+        "label": "gut",
+        "date": "2025-09-26",
+        "dateText": "26.09.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität kann überzeugen und auch der Tragekomfort ist lobenswert. Die Akkulaufzeit liegt bei 7 Stunden, was nur ein mittelmäßiger Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6902194b45db616e1a51aa29"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -2602,7 +3097,7 @@
       "batteryHours": null,
       "weightGrams": 11.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202662017_-freebuds-5-huawei.html",
       "image": "assets/testde/ct-113-2023-ic21776-0197-00.webp",
       "price": 167.0,
       "priceSource": "test.de",
@@ -2617,7 +3112,18 @@
         "available": false,
         "page": 5
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 3.3,
+        "gradeText": "befriedigend (3,3)",
+        "label": "befriedigend",
+        "date": "2023-08-02",
+        "dateText": "02.08.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist überzeugend, das ANC arbeitet effektiv und die InEars sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort ist allerdings nur mäßig und auch die Bedienung könnte besser sein. Die Akkulaufzeit liegt bei nur 3:30 Stunden, was die Konkurrenz deutlich überbieten kann. Schadstoffe spielen hier keine Rolle.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/64e88d07b2ef3a51203a7663"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -2629,7 +3135,7 @@
       "batteryHours": null,
       "weightGrams": 10.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202282533_-freebuds-5i-huawei.html",
       "image": "assets/testde/ct-113-2023-ic21776-0178-00.webp",
       "price": 107.0,
       "priceSource": "test.de",
@@ -2644,7 +3150,18 @@
         "available": true,
         "page": 5
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.3,
+        "gradeText": "gut (2,3)",
+        "label": "gut",
+        "date": "2023-08-02",
+        "dateText": "02.08.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Klang ist einwandfrei und das ANC macht einen starken Eindruck. Der Tragekomfort im Alltag und beim Sport ist gut und die Bedienung klappt ohne größere Probleme. Als Headset sind die FreeBuds 5i nicht die beste Wahl. Die Akkulaufzeit beträgt 6:15 Stunden, was ein mittelmäßiger Wert ist. Schadstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/64e88d07b2ef3a51203a7657"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -2656,7 +3173,7 @@
       "batteryHours": null,
       "weightGrams": 10.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/206501520_-freebuds-6-huawei.html",
       "image": "assets/testde/ct-113-2023-ic21776-0381-00.webp",
       "price": 176.0,
       "priceSource": "test.de",
@@ -2671,7 +3188,18 @@
         "available": false,
         "page": 5
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 3.7,
+        "gradeText": "ausreichend (3,7)",
+        "label": "ausreichend",
+        "date": "2025-09-26",
+        "dateText": "26.09.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die FreeBuds 6 klingen solide, aber ihr ANC kann nicht überzeugen. Auch beim Tragekomfort und der Bedienung gibt es noch Verbesserungsbedarf. Der Akku hält 4:45 Stunden durch, was ein mäßiger Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6902194b45db616e1a51aa2b"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -2683,7 +3211,7 @@
       "batteryHours": null,
       "weightGrams": 11.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204332250_-freebuds-6i-huawei.html",
       "image": "assets/testde/ct-113-2023-ic21776-0327-00.webp",
       "price": 96.0,
       "priceSource": "test.de",
@@ -2698,7 +3226,18 @@
         "available": true,
         "page": 5
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.1,
+        "gradeText": "gut (2,1)",
+        "label": "gut",
+        "date": "2025-02-04",
+        "dateText": "04.02.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist einwandfrei und das ANC wurde ebenfalls mit „gut“ benotet. Der Tragekomfort ist sehr hoch, sogar beim Sport. Lobenswert ist zudem die Handhabung. Die Akkulaufzeit beträgt 6:15 Stunden, was ein mäßiger Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/67bdd04fb71744763e64c069"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -2737,7 +3276,7 @@
       "batteryHours": null,
       "weightGrams": 12.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202006469_-freebuds-pro-2-huawei.html",
       "image": "assets/testde/ct-113-ic21776-0136-00.webp",
       "price": 216.0,
       "priceSource": "test.de",
@@ -2752,7 +3291,18 @@
         "available": false,
         "page": 5
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.2,
+        "gradeText": "gut (2,2)",
+        "label": "gut",
+        "date": "2022-12-07",
+        "dateText": "07.12.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität und das ANC wurden mit „gut“ bewertet. Außerdem sind die Freebuds Pro 2 unempfindlich gegen Störeinflüsse. Der Tragekomfort im Alltag ist hoch, aber für Sport gibt es bessere Alternativen. Deutlicher Verbesserungsbedarf besteht bei der Gebrauchsanleitung. Die Akkulaufzeit beträgt 7:15 Stunden, was ein guter Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/63988e311d87312f405465b4"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -2764,7 +3314,7 @@
       "batteryHours": null,
       "weightGrams": 12.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203385840_-freebuds-pro-3-huawei.html",
       "image": "assets/testde/ct-113-2023-ic21776-0244-00.webp",
       "price": 293.0,
       "priceSource": "test.de",
@@ -2779,7 +3329,18 @@
         "available": false,
         "page": 5
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.2,
+        "gradeText": "gut (2,2)",
+        "label": "gut",
+        "date": "2024-04-26",
+        "dateText": "26.04.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Huawei FreeBuds Pro 3 klingen gut, und sind unempfindlich gegenüber Störeinflüsse. Das ANC arbeitet einwandfrei, der Tragekomfort ist stets hoch und die Bedienung klappt ohne Probleme. Unschön fallen die Qualität des Mikrofons und die mäßige Akkulaufzeit von 4:45 Stunden auf. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/663e240f97d361532d28d539"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -2791,7 +3352,7 @@
       "batteryHours": null,
       "weightGrams": 14.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/205558113_-freebuds-pro-4-huawei.html",
       "image": "assets/testde/ct-113-2023-ic21776-0361-00.webp",
       "price": 174.0,
       "priceSource": "test.de",
@@ -2806,7 +3367,18 @@
         "available": true,
         "page": 5
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2,
+        "gradeText": "gut (2,0)",
+        "label": "gut",
+        "date": "2025-07-01",
+        "dateText": "01.07.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Freebuds Pro 4 klingen gut, sie filtern Außengeräusche prima heraus und sie sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort ist stets hoch und die Bedienung geht vollkommen in Ordnung. Der Akku hält 5:15 Stunden durch, was ein mittelmäßiger Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/687f34dcd5f5c27f900cf76f"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -3007,7 +3579,7 @@
       "batteryHours": null,
       "weightGrams": 24.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202148620_-endurance-peak-iii-jbl-audio.html",
       "image": "assets/testde/ct-113-ic21776-0173-00.webp",
       "price": 210.0,
       "priceSource": "test.de",
@@ -3022,7 +3594,18 @@
         "available": false,
         "page": 6
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.2,
+        "gradeText": "gut (2,2)",
+        "label": "gut",
+        "date": "2023-05-15",
+        "dateText": "15.05.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die JBL Endurance Peak 3 liefern einen guten Klang und sie sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort im Alltag ist gut und die Bedienung geht in Ordnung. Als Headset lassen sich die InEars prima verwenden. Die Akkulaufzeit beträgt 10:45 Stunden, was ein hervorragender Wert ist. Die Schadstoffbelastung ist etwas erhöht.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/64675848507a3f66291df05b"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -3061,7 +3644,7 @@
       "batteryHours": null,
       "weightGrams": 21.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/207126779_-endurance-zone-jbl-audio.html",
       "image": "assets/testde/ct-113-2023-ic21776-0409-00.webp",
       "price": 84.0,
       "priceSource": "test.de",
@@ -3076,7 +3659,18 @@
         "available": true,
         "page": 6
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.4,
+        "gradeText": "gut (2,4)",
+        "label": "gut",
+        "date": "2026-01-08",
+        "dateText": "08.01.2026",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Klang geht in Ordnung, die Bedienung gelingt ohne Probleme und der Tragekomfort im Alltag ist gut. Verbesserungsbedarf besteht bei den Gebrauchsinformationen. Der Akku hält 8:15 Stunden durch, was ein guter Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6971efa60cdac26f07b69210"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -3088,7 +3682,7 @@
       "batteryHours": null,
       "weightGrams": 213.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201198495_-live-460nc-jbl-audio.html",
       "image": "assets/testde/ct-113-ic21776-0022-00.webp",
       "price": 123.0,
       "priceSource": "test.de",
@@ -3103,7 +3697,18 @@
         "available": true,
         "page": 6
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2,
+        "gradeText": "gut (2,0)",
+        "label": "gut",
+        "date": "2021-10-08",
+        "dateText": "08.10.2021",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die JBL Live 460NC klingen gut und sie bietet eine starke aktive Geräuschunterdrückung. Der Tragekomfort ist hoch und die Bedienung ist einfach. Die Akkulaufzeit beträgt 41:15 Stunden, was ein überzeugender Wert ist. Die Haltbarkeit macht einen guten Eindruck und problematische Inhaltsstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6170171e8837ba28b7d8ca19"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -3115,7 +3720,7 @@
       "batteryHours": null,
       "weightGrams": 262.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201538578_-live-660nc-jbl-audio.html",
       "image": "assets/testde/ct-113-ic21776-0008-00.webp",
       "price": 196.0,
       "priceSource": "test.de",
@@ -3130,7 +3735,18 @@
         "available": false,
         "page": 6
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.9,
+        "gradeText": "gut (1,9)",
+        "label": "gut",
+        "date": "2021-10-08",
+        "dateText": "08.10.2021",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die JBL Live 660NC bieten eine gute Klangqualität und Außengeräusche werden prima unterdrückt. Der Tragekomfort ist stets gut und die Bedienung gelingt ohne Probleme. Der Akku hält fast 42 Stunden durch, was eine sehr lange Laufzeit ist. An der Haltbarkeit gibt es auch nichts auszusetzen und kritische Inhaltsstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6170171e8837ba28b7d8ca17"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -3250,7 +3866,7 @@
       "batteryHours": null,
       "weightGrams": 10.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204449006_-live-beam-3-jbl-audio.html",
       "image": "assets/testde/ct-113-2023-ic21776-0301-00.webp",
       "price": 170.0,
       "priceSource": "test.de",
@@ -3265,7 +3881,18 @@
         "available": true,
         "page": 6
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.1,
+        "gradeText": "gut (2,1)",
+        "label": "gut",
+        "date": "2024-12-04",
+        "dateText": "04.12.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die JBL Live Beam 3 klingen gut, sie sind unempfindlich gegenüber Störeinflüsse und unterdrücken prima Umgebungsgeräusche. Der Tragekomfort ist stets hoch und die Bedienung klappt einwandfrei. Die Akkulaufzeit beträgt 8,5 Stunden was ein guter Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/676040226545e2610cc6d99d"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -3304,7 +3931,7 @@
       "batteryHours": null,
       "weightGrams": 10.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204751636_-live-buds-3-jbl-audio.html",
       "image": "assets/testde/ct-113-2023-ic21776-0325-00.webp",
       "price": 147.0,
       "priceSource": "test.de",
@@ -3319,7 +3946,18 @@
         "available": true,
         "page": 6
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.8,
+        "gradeText": "gut (1,8)",
+        "label": "gut",
+        "date": "2025-02-04",
+        "dateText": "04.02.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Klang ist gut und das ANC macht einen starken Job. Die Bedienung und der Tragekomfort sind ebenfalls einwandfrei. Der Akku hält 8,5 Stunden durch, was ein sehr guter Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/67bdd04fb71744763e64c06b"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -3358,7 +3996,7 @@
       "batteryHours": null,
       "weightGrams": 10.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202309105_-live-flex-jbl-audio.html",
       "image": "assets/testde/ct-113-2023-ic21776-0177-00.webp",
       "price": 117.0,
       "priceSource": "test.de",
@@ -3373,7 +4011,18 @@
         "available": true,
         "page": 6
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 4.3,
+        "gradeText": "ausreichend (4,3)",
+        "label": "ausreichend",
+        "date": "2023-08-02",
+        "dateText": "02.08.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die JBL Live Flex klingen ordentlich, mehr auch nicht. Die aktive Geräuschunterdrückung kann überhaupt nicht überzeugen. Der Tragekomfort könnte auch besser sein. Die Bedienung gelingt aber ohne Probleme. Die Akkulaufzeit liegt bei 6 Stunden, was ein mittelmäßiger Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/64e88d07b2ef3a51203a7665"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -3385,7 +4034,7 @@
       "batteryHours": null,
       "weightGrams": 9.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204449788_-live-flex-3-jbl-audio.html",
       "image": "assets/testde/ct-113-2023-ic21776-0326-00.webp",
       "price": 133.0,
       "priceSource": "test.de",
@@ -3400,7 +4049,18 @@
         "available": true,
         "page": 6
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.3,
+        "gradeText": "gut (2,3)",
+        "label": "gut",
+        "date": "2025-02-04",
+        "dateText": "04.02.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Sound ist stark, aber die Geräuschunterdrückung ist nur mittelmäßig. Auch beim Tragekomfort gibt es noch etwas Steigerungspotenzial. Die Bedienung klappt aber einwandfrei und der Akku hält lobenswerte 7 Stunden durch.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/67bdd04fb71744763e64c06d"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -3439,7 +4099,7 @@
       "batteryHours": null,
       "weightGrams": 14.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/200800173_-live-free-nc-tws-jbl-audio.html",
       "image": "assets/testde/ct-113-ic21776-0009-00.webp",
       "price": 107.0,
       "priceSource": "test.de",
@@ -3454,7 +4114,18 @@
         "available": false,
         "page": 7
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.3,
+        "gradeText": "gut (2,3)",
+        "label": "gut",
+        "date": "2021-10-08",
+        "dateText": "08.10.2021",
+        "tester": "Stiftung Warentest online und in der Ausgabe 11/2021",
+        "verdict": "Die JBL Live Free NC+ klingen gut und auch ihre aktive Geräuschunterdrückung macht einen starken Eindruck. Der Tragekomfort ist hoch, sogar bei Bewegungen. Der Akku hält 6:15 Stunden durch, was ein mittelmäßiger Wert ist. Einwandfrei sind hingegen die Haltbarkeit und der Verzicht auf problematische Inhaltsstoffe.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6170171e8837ba28b7d8ca01"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -3466,7 +4137,7 @@
       "batteryHours": null,
       "weightGrams": 10.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202012745_-live-pro-2-tws-jbl-audio.html",
       "image": "assets/testde/ct-113-ic21776-0134-00.webp",
       "price": 77.0,
       "priceSource": "test.de",
@@ -3481,7 +4152,18 @@
         "available": true,
         "page": 7
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.1,
+        "gradeText": "gut (2,1)",
+        "label": "gut",
+        "date": "2022-12-07",
+        "dateText": "07.12.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Nicht nur die Klangqualität kann überzeugen, sondern auch die aktive Geräuschunterdrückung. Der Tragekomfort im Alltag ist hoch, doch für Sport gibt es bessere Kopfhörer. Als Headset sind die Live Pro 2 TWS aber eine gute Wahl. Der Akku hält 9:45 Stunden durch, was ein beeindruckender Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/63988e311d87312f405465b6"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -3493,7 +4175,7 @@
       "batteryHours": null,
       "weightGrams": 13.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202045900_-reflect-aero-tws-jbl-audio.html",
       "image": "assets/testde/ct-113-ic21776-0157-00.webp",
       "price": 115.0,
       "priceSource": "test.de",
@@ -3508,7 +4190,18 @@
         "available": true,
         "page": 7
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.2,
+        "gradeText": "gut (2,2)",
+        "label": "gut",
+        "date": "2023-02-14",
+        "dateText": "14.02.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Positiv fallen die Klangqualität und die aktive Geräuschunterdrückung auf. Der Tragekomfort im Alltag ist gut und die Bedienung klappt ohne größere Probleme. Als Headset sind die InEars gut geeignet. Die Akkulaufzeit beträgt 9:15 Stunden, was ein sehr guter Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/63f3365d507a3f66291dd4c9"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -3520,7 +4213,7 @@
       "batteryHours": null,
       "weightGrams": 19.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/206937354_-sense-lite-jbl-audio.html",
       "image": "assets/testde/ct-113-2023-ic21776-0427-00.webp",
       "price": 80.0,
       "priceSource": "test.de",
@@ -3535,7 +4228,18 @@
         "available": true,
         "page": 7
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2,
+        "gradeText": "gut (2,0)",
+        "label": "gut",
+        "date": "2026-01-28",
+        "dateText": "28.01.2026",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität, die Handhabung der Tragekomfort wurden mit „gut“ benotet. Der Akku hält 8:45 Stunden durch, was ein hervorragender Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/69fb363667c9451b9b78f280"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -3628,7 +4332,7 @@
       "batteryHours": null,
       "weightGrams": 278.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202244582_-tour-one-m2-jbl-audio.html",
       "image": "assets/testde/ct-113-2023-ic21776-0184-00.webp",
       "price": 260.0,
       "priceSource": "test.de",
@@ -3643,7 +4347,18 @@
         "available": true,
         "page": 7
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.3,
+        "gradeText": "gut (2,3)",
+        "label": "gut",
+        "date": "2023-08-02",
+        "dateText": "02.08.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "In den Bereichen Klangqualität und aktive Geräuschunterdrückung hat der Kopfhörer gute Testresultate erzielt. Seine Bedienung ist einfach, aber sein Tragekomfort könnte besser sein. Auch bei der Haltbarkeit gibt es noch Optimierungsbedarf. Der Akku hält aber lange durch (46:45 Stunden). Schadstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/64e88d07b2ef3a51203a766f"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -3655,7 +4370,7 @@
       "batteryHours": null,
       "weightGrams": 279.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/206220484_-tour-one-m3-jbl-audio.html",
       "image": "assets/testde/ct-113-2023-ic21776-0375-00.webp",
       "price": 253.0,
       "priceSource": "test.de",
@@ -3670,7 +4385,18 @@
         "available": true,
         "page": 7
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.7,
+        "gradeText": "gut (1,7)",
+        "label": "gut",
+        "date": "2025-12-16",
+        "dateText": "16.12.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist gut und das ANC macht einen hervorragenden Job. Die Bedienung und der Tragekomfort sind ebenfalls lobenswert. Der Akku hält 48:15 Stunden durch, was ein sehr guter Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/69415a259707c2063a2d22b8"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -3682,7 +4408,7 @@
       "batteryHours": null,
       "weightGrams": 12.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202530298_-tour-pro-2-jbl-audio.html",
       "image": "assets/testde/ct-113-2023-ic21776-0181-00.webp",
       "price": 216.0,
       "priceSource": "test.de",
@@ -3697,7 +4423,18 @@
         "available": true,
         "page": 7
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2,
+        "gradeText": "gut (2,0)",
+        "label": "gut",
+        "date": "2023-08-02",
+        "dateText": "02.08.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die InEars klingen gut und sie bietet eine einwandfrei aktive Geräuschunterdrückung. Der Tragekomfort im Alltag ist hoch und die Bedienung klappt ohne Probleme. Auch als Headset machen die JBL Tour Pro 2 eine gute Figur. Der Akku hält 8:15 Stunden durch, was ein sehr guter Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/64e88d07b2ef3a51203a764d"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -3759,7 +4496,7 @@
       "batteryHours": null,
       "weightGrams": 158.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201018424_-tune-510bt-jbl-audio.html",
       "image": "assets/testde/ct-113-ic21776-0007-00.webp",
       "price": 50.0,
       "priceSource": "test.de",
@@ -3774,7 +4511,18 @@
         "available": true,
         "page": 7
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.4,
+        "gradeText": "gut (2,4)",
+        "label": "gut",
+        "date": "2021-10-08",
+        "dateText": "08.10.2021",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Klanglich kann der Kopfhörer nicht hundertprozentig überzeugen. Die Bedienung ist einfach und der Tragekomfort im Alltag ist hoch. Verbesserungsbedarf gibt es bei der Gebrauchsanleitung. Der Akku hält stolze 41:15 Stunden durch. Weniger beeindruckend ist die Haltbarkeit. Lobenswert ist der Verzicht auf kritische Inhaltsstoffe.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6170171e8837ba28b7d8ca23"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -3786,7 +4534,7 @@
       "batteryHours": null,
       "weightGrams": 158.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202422473_-tune-520bt-jbl-audio.html",
       "image": "assets/testde/ct-113-2023-ic21776-0190-00.webp",
       "price": 45.0,
       "priceSource": "test.de",
@@ -3801,7 +4549,18 @@
         "available": true,
         "page": 7
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 3.5,
+        "gradeText": "befriedigend (3,5)",
+        "label": "befriedigend",
+        "date": "2023-08-02",
+        "dateText": "02.08.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der JBL Tune 520BT klingt mittelmäßig und er ist bestens gegen Störeinflüsse gerüstet. Seine Tragekomfort geht in Ordnung und seine Bedienung klappt ohne Probleme. Verbesserungsbedarf gibt es aber noch bei der Gebrauchsanleitung. Die Akkulaufzeit liegt bei 58:45, was ein sehr guter Wert ist. Den Falltest hat der Kopfhörer nicht bestanden.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/64e88d07b2ef3a51203a7677"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -3840,7 +4599,7 @@
       "batteryHours": null,
       "weightGrams": 173.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202796111_-tune-670nc-jbl-audio.html",
       "image": "assets/testde/ct-113-2023-ic21776-0205-00.webp",
       "price": 77.0,
       "priceSource": "test.de",
@@ -3855,7 +4614,18 @@
         "available": true,
         "page": 7
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.6,
+        "gradeText": "befriedigend (2,6)",
+        "label": "befriedigend",
+        "date": "2023-10-20",
+        "dateText": "20.10.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der JBL Tune 670NC klingt gut, er bietet eine ausgezeichnete aktive Geräuschunterdrückung und er ist unempfindlich gegenüber Störeinflüsse. Die Bedienung ist einfach, aber der Tragekomfort könnte besser sein. Der Akku hält 45 Stunden durch, was ein sehr guter Wert ist. Schadstoffe wurden nicht entdeckt, aber die Haltbarkeit des Kopfhörers ist verbesserungswürdig.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/653660cd26f8812316b3bb3a"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -3894,7 +4664,7 @@
       "batteryHours": null,
       "weightGrams": 222.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202496304_-tune-720bt-jbl-audio.html",
       "image": "assets/testde/ct-113-2023-ic21776-0182-00.webp",
       "price": 85.0,
       "priceSource": "test.de",
@@ -3909,7 +4679,18 @@
         "available": true,
         "page": 7
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2,
+        "gradeText": "gut (2,0)",
+        "label": "gut",
+        "date": "2023-08-02",
+        "dateText": "02.08.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Kopfhörer klingt gut und er ist unempfindlich gegenüber Störeinflüsse. Der Tragekomfort geht in Ordnung und die Bedienung klappt einwandfrei. Allerdings gibt es bei der Gebrauchsanleitung noch Verbesserungsbedarf. Die Akkulaufzeit beträgt 94:30 Stunden, was ein beeindruckender Wert ist. Schadstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/64e88d07b2ef3a51203a7667"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -4052,7 +4833,7 @@
       "batteryHours": null,
       "weightGrams": 10.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202668409_-tune-beam-jbl-audio.html",
       "image": "assets/testde/ct-113-2023-ic21776-0198-00.webp",
       "price": 79.0,
       "priceSource": "test.de",
@@ -4067,7 +4848,18 @@
         "available": true,
         "page": 8
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.2,
+        "gradeText": "gut (2,2)",
+        "label": "gut",
+        "date": "2023-08-02",
+        "dateText": "02.08.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die InEars klingen gut und sie sind unempfindlich gegenüber Störeinflüsse. Allerdings ist die Geräuschunterdrückung nur mittelmäßig. Der Tragekomfort ist stets einwandfrei und auch die Bedienung kann überzeugen. Die Akkulaufzeit beträgt 11:45 Stunden, was ein sehr guter Wert ist. Wünschenswert ist eine bessere Gebrauchsanleitung.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/64e88d07b2ef3a51203a7655"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -4079,7 +4871,7 @@
       "batteryHours": null,
       "weightGrams": 11.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/205149906_-tune-beam-2-jbl-audio.html",
       "image": "assets/testde/ct-113-2023-ic21776-0363-00.webp",
       "price": 79.0,
       "priceSource": "test.de",
@@ -4094,7 +4886,18 @@
         "available": true,
         "page": 8
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.8,
+        "gradeText": "gut (1,8)",
+        "label": "gut",
+        "date": "2025-07-01",
+        "dateText": "01.07.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist gut und das ANC macht einen starken Job. Außerdem sitzen die InEars stets gut und sie lassen sich einfach handhaben. Die Akkulaufzeit liegt bei 10:30 Stunden, was ein guter Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/687f34dcd5f5c27f900cf771"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -4106,7 +4909,7 @@
       "batteryHours": null,
       "weightGrams": 11.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202734107_-tune-buds-jbl-audio.html",
       "image": "assets/testde/ct-113-2023-ic21776-0199-00.webp",
       "price": 78.0,
       "priceSource": "test.de",
@@ -4121,7 +4924,18 @@
         "available": true,
         "page": 8
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.2,
+        "gradeText": "gut (2,2)",
+        "label": "gut",
+        "date": "2023-10-20",
+        "dateText": "20.10.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die InEars von JBL klingen gut und sie bietet eine einwandfrei aktive Geräuschunterdrückung. Sie lassen sich einfach bedienen, aber ihr Tragekomfort ist mäßig. Der Akku hält 11:15 Stunden durch, was ein ausgezeichneter Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/653660cd26f8812316b3bb34"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -4133,7 +4947,7 @@
       "batteryHours": null,
       "weightGrams": 11.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/205121044_-tune-buds-2-jbl-audio.html",
       "image": "assets/testde/ct-113-2023-ic21776-0365-00.webp",
       "price": 75.0,
       "priceSource": "test.de",
@@ -4148,7 +4962,18 @@
         "available": true,
         "page": 8
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2,
+        "gradeText": "gut (2,0)",
+        "label": "gut",
+        "date": "2025-07-01",
+        "dateText": "01.07.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die JBL Tune Buds 2 klingen gut, sie besitzen ein starkes ANC und sie sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort im Alltag ist hoch und die Bedienung gelingt ohne Probleme. Der Akku hält 10:15 Stunden, was ein guter Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/687f34dcd5f5c27f900cf773"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -4160,7 +4985,7 @@
       "batteryHours": null,
       "weightGrams": 9.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202024610_-tune-flex-tws-jbl-audio.html",
       "image": "assets/testde/ct-113-ic21776-0145-00.webp",
       "price": 100.0,
       "priceSource": "test.de",
@@ -4175,7 +5000,18 @@
         "available": true,
         "page": 8
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.2,
+        "gradeText": "gut (2,2)",
+        "label": "gut",
+        "date": "2023-01-24",
+        "dateText": "24.01.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Fazit: Die JBL Tune Flex liefern einen guten Klang, aber sie sind etwas empfindlich gegenüber Störeinflüsse und die Geräuschunterdrückung ist nur mittelmäßig. Der Tragekomfort ist hoch, auch bei Bewegungen. Die Bedienung klappt einwandfrei, aber die Gebrauchsinformationen sind verbesserungswürdig. Steigerungspotenzial gibt es auch bei der Akkulaufzeit, die nur 5:30 Stunden beträgt.",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/63f3365d507a3f66291dd4d9",
+        "history": [],
+        "source": "idealo"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -4187,7 +5023,7 @@
       "batteryHours": null,
       "weightGrams": 9.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/205117033_-tune-flex-2-jbl-audio.html",
       "image": "assets/testde/ct-113-2023-ic21776-0364-00.webp",
       "price": 66.0,
       "priceSource": "test.de",
@@ -4202,7 +5038,18 @@
         "available": true,
         "page": 8
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.4,
+        "gradeText": "gut (2,4)",
+        "label": "gut",
+        "date": "2025-07-01",
+        "dateText": "01.07.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die InEars klingen gut, ihr ANC arbeitet solide und sie sind unempfindlich gegenüber Störeinflüsse. Die Bedienung gelingt ohne Probleme, aber der Tragekomfort ist nur mittelmäßig. Der Akku hält 8:45 Stunden, was ein guter Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/687f34dcd5f5c27f900cf775"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -4318,7 +5165,7 @@
       "batteryHours": null,
       "weightGrams": 8.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202125673_-wave-flex-jbl-audio.html",
       "image": "assets/testde/ct-113-ic21776-0158-00.webp",
       "price": 70.0,
       "priceSource": "test.de",
@@ -4333,7 +5180,18 @@
         "available": true,
         "page": 8
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.4,
+        "gradeText": "gut (2,4)",
+        "label": "gut",
+        "date": "2023-02-14",
+        "dateText": "14.02.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Wave Flex klingen ordentlich und sie sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort ist einwandfrei und die Bedienung klappt ohne größere Probleme. Allerdings sollte JBL bei den Gebrauchsinformation noch nachbessern. Der Akku hält 9:15 Stunden durch, was ein sehr guter Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/63f3365d507a3f66291dd4cb"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -4345,7 +5203,7 @@
       "batteryHours": null,
       "weightGrams": 8.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/205493665_-wave-flex-2-jbl-audio.html",
       "image": "assets/testde/ct-113-2023-ic21776-0370-00.webp",
       "price": 60.0,
       "priceSource": "test.de",
@@ -4360,7 +5218,18 @@
         "available": true,
         "page": 8
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 3.5,
+        "gradeText": "befriedigend (3,5)",
+        "label": "befriedigend",
+        "date": "2025-07-01",
+        "dateText": "01.07.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Klang ist wenig beeindruckend und auch der Tragekomfort könnte besser sein. Die Bedienung klappt aber ohne Probleme. Die Akkulaufzeit beträgt 9,5 Stunden, was ein guter Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/687f34dcd5f5c27f900cf777"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -4426,7 +5295,7 @@
       "batteryHours": null,
       "weightGrams": 8.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201857274_-go-air-pop-jlab-audio.html",
       "image": "assets/testde/ct-113-ic21776-0131-00.webp",
       "price": 26.89,
       "priceSource": "test.de",
@@ -4441,7 +5310,18 @@
         "available": true,
         "page": 8
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.4,
+        "gradeText": "gut (2,4)",
+        "label": "gut",
+        "date": "2022-12-07",
+        "dateText": "07.12.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Kopfhörer klingen ordentlich und sie sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort ist gut, auch bei Bewegungen. Die Bedienung und die Eignung als Headset wurden nur mit „befriedigend“ benotet. Die Akkulaufzeit beträgt 9:15 Stunden, was ein guter Wert ist. Verbesserungsbedarf gibt es noch bei der Haltbarkeit.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/63988e311d87312f405465b8"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -4453,7 +5333,7 @@
       "batteryHours": null,
       "weightGrams": 13.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202046859_-go-air-sport-jlab-audio.html",
       "image": "assets/testde/ct-113-ic21776-0133-00.webp",
       "price": 29.99,
       "priceSource": "test.de",
@@ -4468,7 +5348,18 @@
         "available": true,
         "page": 8
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.4,
+        "gradeText": "gut (2,4)",
+        "label": "gut",
+        "date": "2022-12-07",
+        "dateText": "07.12.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist solide und die Kopfhörer sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort ist gut, auch bei Bewegungen. Die Bedienung klappt ohne größere Probleme, allerdings ist sollte der Hersteller die Gebrauchsanleitung verbessern. Der Akku hält 9 Stunden durch, was ein guter Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/63988e311d87312f405465ba"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -4480,7 +5371,7 @@
       "batteryHours": null,
       "weightGrams": 8.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/206190064_-go-pop-anc-jlab-audio.html",
       "image": "assets/testde/ct-113-2023-ic21776-0425-00.webp",
       "price": 35.0,
       "priceSource": "test.de",
@@ -4495,7 +5386,18 @@
         "available": true,
         "page": 8
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.5,
+        "gradeText": "gut (2,5)",
+        "label": "gut",
+        "date": "2026-01-28",
+        "dateText": "28.01.2026",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität und die aktive Geräuschunterdrückung gehen in Ordnung. Die Handhabung und der Tragekomfort sind einwandfrei. Die Akkulaufzeit von 6:15 Stunden ist nur mittelmäßig.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/69fb363667c9451b9b78f282"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -4507,7 +5409,7 @@
       "batteryHours": null,
       "weightGrams": 11.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202107577_-jbuds-air-pro-jlab-audio.html",
       "image": "assets/testde/ct-113-ic21776-0168-00.webp",
       "price": 51.0,
       "priceSource": "test.de",
@@ -4522,7 +5424,18 @@
         "available": true,
         "page": 8
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.3,
+        "gradeText": "gut (2,3)",
+        "label": "gut",
+        "date": "2023-05-15",
+        "dateText": "15.05.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist gut und die InEars sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort ist stets hoch und die Bedienung geht in Ordnung. Nur die Gebrauchsinformationen sind verbesserungswürdig. Die Akkulaufzeit beträgt 7,5 Stunden, was ein guter Wert ist. Schadstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/64675848507a3f66291df05d"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -4534,7 +5447,7 @@
       "batteryHours": null,
       "weightGrams": 10.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204256653_-jbuds-anc-3-jlab-audio.html",
       "image": "assets/testde/ct-113-2023-ic21776-0266-00.webp",
       "price": 47.0,
       "priceSource": "test.de",
@@ -4549,7 +5462,18 @@
         "available": true,
         "page": 8
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2,
+        "gradeText": "gut (2,0)",
+        "label": "gut",
+        "date": "2024-06-19",
+        "dateText": "19.06.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität und die aktive Geräuschunterdrückung wurden mit „gut“ benotet. Der Tragekomfort ist stets einwandfrei und auch die Bedienung klappt ohne Probleme. Dennoch ist eine vernünftige Gebrauchsanleitung wünschenswert. Die Akkulaufzeit beträgt 6:15 Stunden, was ein mittelmäßiger Wert ist. Schadstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/66797f02994c0b64c874ad5e"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -4561,7 +5485,7 @@
       "batteryHours": null,
       "weightGrams": 236.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204965065_-jbuds-lux-anc-jlab-audio.html",
       "image": "assets/testde/ct-113-2023-ic21776-0287-00.webp",
       "price": 83.0,
       "priceSource": "test.de",
@@ -4576,7 +5500,18 @@
         "available": true,
         "page": 8
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.1,
+        "gradeText": "gut (2,1)",
+        "label": "gut",
+        "date": "2024-12-04",
+        "dateText": "04.12.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Kopfhörer klingt gut und er unterdrückt effektiv Umgebungsgeräusche. Seine Tragekomfort ist hoch, aber nicht beim Sport. Die Bedienung klappt einwandfrei und der Akku hält sehr lange durch (48 Stunden).",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/676040226545e2610cc6d9c1"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -4588,7 +5523,7 @@
       "batteryHours": null,
       "weightGrams": 7.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203416524_-jbuds-mini-jlab-audio.html",
       "image": "assets/testde/ct-113-2023-ic21776-0243-00.webp",
       "price": 50.0,
       "priceSource": "test.de",
@@ -4603,7 +5538,18 @@
         "available": true,
         "page": 9
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.2,
+        "gradeText": "gut (2,2)",
+        "label": "gut",
+        "date": "2024-04-26",
+        "dateText": "26.04.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Positiv fallen die Klangqualität, der Tragekomfort und die Handhabung auf. Als Headset sind die InEars ebenfalls eine gute Wahl. Die Akkulaufzeit beträgt 6:45 Stunden, was ein mittelmäßiger Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/663e240f97d361532d28d53d"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -4669,7 +5615,7 @@
       "batteryHours": null,
       "weightGrams": 9.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202241989_-ha-a30t-jvc.html",
       "image": "assets/testde/ct-113-ic21776-0146-00.webp",
       "price": 77.0,
       "priceSource": "test.de",
@@ -4684,7 +5630,18 @@
         "available": true,
         "page": 9
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.1,
+        "gradeText": "gut (2,1)",
+        "label": "gut",
+        "date": "2023-02-14",
+        "dateText": "14.02.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist gut, die aktive Geräuschunterdrückung arbeitet prima und die InEars sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort ist hoch, sogar bei Bewegungen und die Bedienung klappt ohne größere Probleme. Der Akku hält 7:15 Stunden durch, was ein mittelmäßiger Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/63f3365d507a3f66291dd4cd"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -4750,7 +5707,7 @@
       "batteryHours": null,
       "weightGrams": 12.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203609859_-tone-free-t90s-lg-electronics.html",
       "image": "assets/testde/ct-113-2023-ic21776-0247-00.webp",
       "price": 93.0,
       "priceSource": "test.de",
@@ -4765,7 +5722,18 @@
         "available": true,
         "page": 9
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.1,
+        "gradeText": "gut (2,1)",
+        "label": "gut",
+        "date": "2024-12-04",
+        "dateText": "04.12.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die LG Tone Free T90S liefern eine gute Klangqualität und sie sind unempfindlich gegenüber Störeinflüsse. Auch das starke ANC, der hohe Tragekomfort und die einfache Bedienung sammeln Pluspunkte. Der Akku hält 5,5 Stunden durch, was ein mittelmäßiger Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/676040226545e2610cc6d99f"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -4804,7 +5772,7 @@
       "batteryHours": null,
       "weightGrams": 11.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201588669_-air-2nd-gen-libratone.html",
       "image": "assets/testde/ct-113-ic21776-0085-00.webp",
       "price": 195.0,
       "priceSource": "test.de",
@@ -4819,7 +5787,18 @@
         "available": true,
         "page": 9
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.7,
+        "gradeText": "befriedigend (2,7)",
+        "label": "befriedigend",
+        "date": "2022-04-01",
+        "dateText": "01.04.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Kopfhörer liefern einen ordentlich Klang, aber die Konkurrenz von Technics, JVC und OnePlus klingt besser. Auch die aktive Geräuschunterdrückung und die Bedienung sind nur mittelmäßig. Der Tragekomfort ist aber stets hoch. Der Akku hält 5 Stunden durch, was ein solider Wert ist. An der Haltbarkeit und den Inhaltsstoffen gibt es ebenfalls nichts auszusetzen.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/625ec56d5ec3546f6a0b25ab"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -4885,7 +5864,7 @@
       "batteryHours": null,
       "weightGrams": 167.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/200799717_-major-iv-marshall.html",
       "image": "assets/testde/ct-113-ic21776-0013-00.webp",
       "price": 85.0,
       "priceSource": "test.de",
@@ -4900,7 +5879,18 @@
         "available": true,
         "page": 9
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.3,
+        "gradeText": "gut (2,3)",
+        "label": "gut",
+        "date": "2021-10-08",
+        "dateText": "08.10.2021",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Marshall Major IV klingen ordentlich, mehr auch nicht. Gegen Störeinflüsse sind die Kopfhörer gut gerüstet, auf einer aktiven Geräuschunterdrückung musst Du aber verzichten. Der Tragekomfort und die Bedienung gehen in Ordnung. Die Akkulaufzeit liegt bei 85:45 Stunden, was ein hervorragend Wert ist. Die Haltbarkeit ist einwandfrei und Schadstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6170171e8837ba28b7d8ca1f"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -4966,7 +5956,7 @@
       "batteryHours": null,
       "weightGrams": 8.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201576765_-minor-iii-marshall.html",
       "image": "assets/testde/ct-113-ic21776-0057-00.webp",
       "price": 90.0,
       "priceSource": "test.de",
@@ -4981,7 +5971,18 @@
         "available": true,
         "page": 9
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 3.1,
+        "gradeText": "befriedigend (3,1)",
+        "label": "befriedigend",
+        "date": "2022-01-28",
+        "dateText": "28.01.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Klang ist nur mittelmäßig, aber der Tragekomfort ist, sogar beim Bewegungen. Die Bedienung im Alltag klappt ohne größere Probleme. Bei der Gebrauchsanleitung sollte Marshall noch nachbessern. Das gilt auch für den Akku, denn eine Laufzeit von 4,5 Stunden ist mager. An der Haltbarkeit der InEars gab es nichts auszusetzen.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/62160752154d593f960ca74e"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -4993,7 +5994,7 @@
       "batteryHours": null,
       "weightGrams": 9.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204290661_-minor-iv-marshall.html",
       "image": "assets/testde/ct-113-2023-ic21776-0279-00.webp",
       "price": 79.0,
       "priceSource": "test.de",
@@ -5008,7 +6009,18 @@
         "available": true,
         "page": 9
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.9,
+        "gradeText": "befriedigend (2,9)",
+        "label": "befriedigend",
+        "date": "2024-11-05",
+        "dateText": "05.11.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist ordentlich und die InEars sind unempfindlich gegenüber Störeinflüsse. Ihre Handhabung ist einfach, aber ihr Tragekomfort könnte besser sein. Der Akku hält 7,5 Stunden durch, was ein guter Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/676040226545e2610cc6d9b5"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -5047,7 +6059,7 @@
       "batteryHours": null,
       "weightGrams": 9.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203385715_-motif-ii-anc-marshall.html",
       "image": "assets/testde/ct-113-2023-ic21776-0234-00.webp",
       "price": 129.0,
       "priceSource": "test.de",
@@ -5062,7 +6074,18 @@
         "available": true,
         "page": 9
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.2,
+        "gradeText": "gut (2,2)",
+        "label": "gut",
+        "date": "2024-02-06",
+        "dateText": "06.02.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist gut und die aktive Geräuschunterdrückung arbeitet einwandfrei. Der Tragekomfort ist hoch, im Alltag sowie beim Sport. Die Akkulaufzeit liegt bei 8:15 Stunden, was ein guter Wert ist. Kritische Inhaltsstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/65fc4f1b0e10316925de4280"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -5074,7 +6097,7 @@
       "batteryHours": null,
       "weightGrams": 10.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/207821602_-ear-3-nothing-tech.html",
       "image": "assets/testde/ct-113-2023-ic21776-0418-00.webp",
       "price": 155.0,
       "priceSource": "test.de",
@@ -5089,7 +6112,18 @@
         "available": true,
         "page": 9
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.2,
+        "gradeText": "gut (2,2)",
+        "label": "gut",
+        "date": "2026-01-28",
+        "dateText": "28.01.2026",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Mit dem Klang kann man sehr zufrieden sein und auch das ANC macht einen guten Job. Lobenswert sind zudem die Handhabung und der Tragekomfort. Die Akkulaufzeit beträgt 5:15 Stunden, was ein mäßiger Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/69fb363667c9451b9b78f284"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -5128,7 +6162,7 @@
       "batteryHours": null,
       "weightGrams": 328.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/206927015_-headphone-1-nothing-tech.html",
       "image": "assets/testde/ct-113-2023-ic21776-0406-00.webp",
       "price": 214.0,
       "priceSource": "test.de",
@@ -5143,7 +6177,18 @@
         "available": true,
         "page": 10
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2,
+        "gradeText": "gut (2,0)",
+        "label": "gut",
+        "date": "2026-01-08",
+        "dateText": "08.01.2026",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Kopfhörer bietet eine gute Klangqualität und ein starkes ANC. Er kann auch prima als Headset verwendet werden. Sein Tragekomfort ist gut, nur beim Sport macht er sich nicht besonders gut. Die Akkulaufzeit liegt bei 41 Stunden, was ein guter Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6971efa60cdac26f07b6920e"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -5182,7 +6227,7 @@
       "batteryHours": null,
       "weightGrams": 9.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/206971696_-buds-4-oneplus.html",
       "image": "assets/testde/ct-113-2023-ic21776-0428-00.webp",
       "price": 94.0,
       "priceSource": "test.de",
@@ -5197,7 +6242,18 @@
         "available": true,
         "page": 10
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.9,
+        "gradeText": "gut (1,9)",
+        "label": "gut",
+        "date": "2026-01-28",
+        "dateText": "28.01.2026",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Kopfhörer liefern einen guten Klang und sie bieten eine sehr starke Geräuschunterdrückung. Ihr Tragekomfort ist hoch, auch beim Sport, und die Bedienung gelingt einwandfrei. Der Akku hält 5:45 Stunden durch, was ein guter Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/69fb363667c9451b9b78f286"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -5209,7 +6265,7 @@
       "batteryHours": null,
       "weightGrams": 10.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202311438_-buds-pro-2-oneplus.html",
       "image": "assets/testde/ct-113-2023-ic21776-0185-00.webp",
       "price": 108.0,
       "priceSource": "test.de",
@@ -5224,7 +6280,18 @@
         "available": true,
         "page": 10
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.1,
+        "gradeText": "gut (2,1)",
+        "label": "gut",
+        "date": "2023-08-02",
+        "dateText": "02.08.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist gut und das ANC macht einen hervorragenden Job. Der Tragekomfort im Alltag ist gut und die Bedienung klappt ohne größere Probleme. Allerdings könnte die Bedienungsanleitung besser sein. Die Akkulaufzeit beträgt 6 Stunden, was ein mittelmäßiger Wert ist. Schadstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/64e88d07b2ef3a51203a764f"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -5236,7 +6303,7 @@
       "batteryHours": null,
       "weightGrams": 11.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204735417_-buds-pro-3-oneplus.html",
       "image": "assets/testde/ct-113-2023-ic21776-0318-00.webp",
       "price": 145.0,
       "priceSource": "test.de",
@@ -5251,7 +6318,18 @@
         "available": true,
         "page": 10
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.9,
+        "gradeText": "gut (1,9)",
+        "label": "gut",
+        "date": "2024-12-04",
+        "dateText": "04.12.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die OnePlus Buds Pro 3 klingen gut, sie sind unempfindlich gegenüber Störeinflüsse und bieten ein starkes ANC. Außerdem sitzen sie gut und lassen sich prima handhaben. Der Akku hält 6 Stunden durch, was ein mäßiger Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/676040226545e2610cc6d9a1"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -5344,7 +6422,7 @@
       "batteryHours": null,
       "weightGrams": 17.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201600398_-t1-fidelio-true-wireless-philips.html",
       "image": "assets/testde/ct-113-ic21776-0099-00.webp",
       "price": 197.0,
       "priceSource": "test.de",
@@ -5359,7 +6437,18 @@
         "available": false,
         "page": 10
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 4.6,
+        "gradeText": "mangelhaft (4,6)",
+        "label": "mangelhaft",
+        "date": "2022-06-29",
+        "dateText": "29.06.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität und die aktive Geräuschunterdrückung sind gut. Der Tragekomfort im Alltag ist hoch und die Bedienung klappt ohne größere Probleme. Auch die Akkulaufzeit von 7 Stunden liegt im grünen Bereich. Weil es aber in den Ohrstöpsel Schadstoffe gibt, wurden die InEars massiv von der",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/630612996641e07d08b446be"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -5425,7 +6514,7 @@
       "batteryHours": null,
       "weightGrams": 218.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201060276_-tah5205bk-philips.html",
       "image": "assets/testde/ct-113-ic21776-0025-00.webp",
       "price": 58.0,
       "priceSource": "test.de",
@@ -5440,7 +6529,18 @@
         "available": true,
         "page": 10
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.5,
+        "gradeText": "gut (2,5)",
+        "label": "gut",
+        "date": "2021-10-08",
+        "dateText": "08.10.2021",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Philips TAH5205BK klingt ordentlich, mehr auch nicht. Gegen Störeinflüsse ist er prima gewappnet, aber eine aktive Geräuschunterdrückung fehlt. Der Tragekomfort ist gut, die Bedienung könnte aber noch besser sein. Die Akkulaufzeit von 35 Stunden geht vollkommen in Ordnung. Verbesserungsbedarf gibt es bei der Haltbarkeit. Bedenkliche Inhaltsstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6170171e8837ba28b7d8ca25"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -5479,7 +6579,7 @@
       "batteryHours": null,
       "weightGrams": 268.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201266858_-tah9505bk-00-philips.html",
       "image": "assets/testde/ct-113-ic21776-0036-00.webp",
       "price": 169.0,
       "priceSource": "test.de",
@@ -5494,7 +6594,18 @@
         "available": true,
         "page": 10
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.4,
+        "gradeText": "gut (2,4)",
+        "label": "gut",
+        "date": "2022-01-10",
+        "dateText": "10.01.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Philips TAH9505 klingt gut, ist unempfindlich gegenüber Störeinflüsse und er besitzt eine starke Geräuschunterdrückung. Der Tragekomfort und die Handhabung können auch überzeugen. Die Eignung als Headset könnte aber besser sein. Der Akku hält 28 Stunden durch, was ein guter Wert ist. An der Haltbarkeit und den Inhaltsstoffen gibt es nichts auszusetzen.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/61f0163185fbbe019a12e011"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -5506,7 +6617,7 @@
       "batteryHours": null,
       "weightGrams": 8.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201518499_-tat2206-philips.html",
       "image": "assets/testde/ct-113-ic21776-0043-00.webp",
       "price": 36.0,
       "priceSource": "test.de",
@@ -5521,7 +6632,18 @@
         "available": true,
         "page": 10
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.8,
+        "gradeText": "befriedigend (2,8)",
+        "label": "befriedigend",
+        "date": "2022-01-10",
+        "dateText": "10.01.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Philips TAT2206 bieten solide Klangeigenschaften und sie sitzen einwandfrei, auch bei Bewegungen. Ihre Handhabung sowie ihre Eignung als Headset ist aber nur mittelmäßig. Die Akkulaufzeit beträgt 6 Stunden, was kein beeindruckender Wert ist. Die Haltbarkeit ist hoch und bedenkliche Inhaltsstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/61f0163185fbbe019a12e005"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -5560,7 +6682,7 @@
       "batteryHours": null,
       "weightGrams": 14.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201857491_-tat8506-philips.html",
       "image": "assets/testde/ct-113-ic21776-0129-00.webp",
       "price": 99.0,
       "priceSource": "test.de",
@@ -5575,7 +6697,18 @@
         "available": true,
         "page": 10
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.2,
+        "gradeText": "gut (2,2)",
+        "label": "gut",
+        "date": "2022-12-07",
+        "dateText": "07.12.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Philips TAT8506 liefern einen guten Klang und sie sind unempfindlich gegenüber Störeinflüsse. Die aktive Geräuschunterdrückung macht einen guten Job. Die Handhabung klappt einwandfrei, der Tragekomfort könnte aber besser sein. Besonders lobenswert ist die enorme Akkulaufzeit von 10:30 Stunden. Auch an der Haltbarkeit der Kopfhörer gibt es nichts auszusetzen.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/63988e311d87312f405465c0"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -5587,7 +6720,7 @@
       "batteryHours": null,
       "weightGrams": 12.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203301791_-galaxy-buds-fe-sm-r400-samsung.html",
       "image": "assets/testde/ct-113-2023-ic21776-0229-00.webp",
       "price": 127.0,
       "priceSource": "test.de",
@@ -5602,7 +6735,18 @@
         "available": true,
         "page": 10
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.7,
+        "gradeText": "gut (1,7)",
+        "label": "gut",
+        "date": "2024-02-06",
+        "dateText": "06.02.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Galaxy Buds FE liefern eine ausgezeichnete Klangqualität, sie sind unempfindlich gegenüber Störeinflüsse und besitzen eine sehr starke Geräuschunterdrückung. Der Tragekomfort ist sehr hoch, sogar bei Bewegungen. Die Akkulaufzeit beträgt 6:30 Stunden, was ein mittelmäßiger Wert ist. Schadstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/65fc4f1b0e10316925de4282"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -5614,7 +6758,7 @@
       "batteryHours": null,
       "weightGrams": 12.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201021637_-galaxy-buds-pro-sm-r190-samsung.html",
       "image": "assets/testde/ct-113-ic21776-0014-00.webp",
       "price": 224.0,
       "priceSource": "test.de",
@@ -5629,7 +6773,18 @@
         "available": true,
         "page": 10
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.9,
+        "gradeText": "gut (1,9)",
+        "label": "gut",
+        "date": "2021-10-08",
+        "dateText": "08.10.2021",
+        "tester": "Stiftung Warentest online und in der Ausgabe 11/2021",
+        "verdict": "Die Galaxy Buds Pro klingen gut und sie bietet eine starke aktive Geräuschunterdrückung. Der Tragekomfort ist hoch, sogar bei Bewegungen. Die Akkulaufzeit beträgt 7:15 Stunden, was ein überzeugender Wert ist. Die Haltbarkeit macht einen guten Eindruck und bedenkliche Inhaltsstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6170171e8837ba28b7d8c9ef"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -5641,7 +6796,7 @@
       "batteryHours": null,
       "weightGrams": 11.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202054802_-galaxy-buds-2-pro-sm-r510-samsung.html",
       "image": "assets/testde/ct-113-ic21776-0142-00.webp",
       "price": 451.0,
       "priceSource": "test.de",
@@ -5656,7 +6811,18 @@
         "available": false,
         "page": 10
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.1,
+        "gradeText": "gut (2,1)",
+        "label": "gut",
+        "date": "2023-01-24",
+        "dateText": "24.01.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist gut, das ANC arbeitet effektiv und die Buds sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort ist hoch, sogar bei Bewegungen. Die Bedienung klappt ohne größere Probleme. Die Akkulaufzeit beträgt 8:30 Stunden, was ein sehr guter Wert ist. Die Haltbarkeit ist ebenfalls hoch und Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/63f3365d507a3f66291dd4db"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -5668,7 +6834,7 @@
       "batteryHours": null,
       "weightGrams": 9.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203019135_-galaxy-buds-3-sm-r530-samsung.html",
       "image": "assets/testde/ct-113-2023-ic21776-0311-00.webp",
       "price": 160.0,
       "priceSource": "test.de",
@@ -5683,7 +6849,18 @@
         "available": true,
         "page": 11
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.7,
+        "gradeText": "befriedigend (2,7)",
+        "label": "befriedigend",
+        "date": "2024-12-04",
+        "dateText": "04.12.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Galaxy Buds3 klingen solide, das Pro-Model klingt aber besser. Das ANC kann nicht so recht überzeugen. Der Tragekomfort ist hoch und die Bedienung klappt ohne Probleme. Der Akku hält 5,5 Stunden durch, was ein mittelmäßiger Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/676040226545e2610cc6d9a3"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -5745,7 +6922,7 @@
       "batteryHours": null,
       "weightGrams": 11.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204522107_-galaxy-buds-3-pro-sm-r630-samsung.html",
       "image": "assets/testde/ct-113-2023-ic21776-0312-00.webp",
       "price": 170.0,
       "priceSource": "test.de",
@@ -5760,7 +6937,18 @@
         "available": true,
         "page": 11
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.1,
+        "gradeText": "gut (2,1)",
+        "label": "gut",
+        "date": "2024-12-04",
+        "dateText": "04.12.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Fazit: Die Galaxy Buds3 Pro bieten eine gute Klangqualität und ein starkes ANC. Der Tragekomfort ist sehr hoch, sogar beim Sport. An der Bedienung gibt es auch nichts auszusetzen. Die Akkulaufzeit beträgt 5:45 Stunden, was ein mittelmäßiger Wert ist.",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/676040226545e2610cc6d9a5",
+        "history": [],
+        "source": "idealo"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -5826,7 +7014,7 @@
       "batteryHours": null,
       "weightGrams": 10.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/206551695_-accentum-open-sennheiser.html",
       "image": "assets/testde/ct-113-2023-ic21776-0405-00.webp",
       "price": 67.0,
       "priceSource": "test.de",
@@ -5841,7 +7029,18 @@
         "available": true,
         "page": 11
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.8,
+        "gradeText": "befriedigend (2,8)",
+        "label": "befriedigend",
+        "date": "2026-01-08",
+        "dateText": "08.01.2026",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Klang geht in Ordnung und die Bedienung klappt ohne Probleme. Der Tragekomfort beim Sport ist schwach und als Headset ist die InEars kaum geeignet. Die Akkulaufzeit beträgt 7 Stunden, was ein guter Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6971efa60cdac26f07b6920a"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -5880,7 +7079,7 @@
       "batteryHours": null,
       "weightGrams": 11.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204336380_-accentum-true-wireless-sennheiser.html",
       "image": "assets/testde/ct-113-2023-ic21776-0298-00.webp",
       "price": 102.0,
       "priceSource": "test.de",
@@ -5895,7 +7094,18 @@
         "available": true,
         "page": 11
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.6,
+        "gradeText": "gut (1,6)",
+        "label": "gut",
+        "date": "2024-12-04",
+        "dateText": "04.12.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die InEars klingen großartig und sie besitzen ein gutes ANC. Lobenswert sind zudem der Tragekomfort und die Handhabung. Die Akkulaufzeit beträgt 7:15 Stunden, was ein guter Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/676040226545e2610cc6d9a7"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -5934,7 +7144,7 @@
       "batteryHours": null,
       "weightGrams": 12.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201588618_-cx-plus-sennheiser.html",
       "image": "assets/testde/ct-113-ic21776-0067-00.webp",
       "price": 151.0,
       "priceSource": "test.de",
@@ -5949,7 +7159,18 @@
         "available": false,
         "page": 11
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2,
+        "gradeText": "gut (2,0)",
+        "label": "gut",
+        "date": "2022-01-28",
+        "dateText": "28.01.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die True-Wireless-Kopfhörer von Sennheiser klingen gut und ihre aktive Geräuschunterdrückung arbeitet einwandfrei. Der Tragekomfort ist hoch, sogar bei Bewegungen, und im Alltag klappt die Bedienung ohne Probleme. Lobenswert ist zudem die lange Akkulaufzeit von 7 Stunden. Bedenkliche Inhaltsstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/62160752154d593f960ca752"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -5961,7 +7182,7 @@
       "batteryHours": null,
       "weightGrams": 13.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201436926_-cx-true-wireless-sennheiser.html",
       "image": "assets/testde/ct-113-ic21776-0048-00.webp",
       "price": 99.0,
       "priceSource": "test.de",
@@ -5976,7 +7197,18 @@
         "available": false,
         "page": 11
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.3,
+        "gradeText": "gut (2,3)",
+        "label": "gut",
+        "date": "2022-01-10",
+        "dateText": "10.01.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die InEars von Sennheiser klingen gut und sie sind unempfindlich gegen Störeinflüsse. Ihre Handhabung ist gut und sie sitzen einwandfrei, auch bei Bewegungen. Die Akkulaufzeit beträgt 7 Stunden, was ein guter Wert ist. Die Haltbarkeit ist vorbildlich und bedenkliche Inhaltsstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/61f0163185fbbe019a12e009"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -5988,7 +7220,7 @@
       "batteryHours": null,
       "weightGrams": 315.0,
       "bluetooth": null,
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202318886_-hd-660s2-sennheiser.html",
       "image": "assets/testde/ct-113-2024-kabel-ic21776-0272-00.webp",
       "price": 436.0,
       "priceSource": "test.de",
@@ -6003,7 +7235,18 @@
         "available": true,
         "page": 11
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.5,
+        "gradeText": "gut (2,5)",
+        "label": "gut",
+        "date": "2024-09-13",
+        "dateText": "13.09.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Sennheiser HD 660S2 klingt zwar etwas matt, dennoch wurde die Klangqualität mit „sehr gut“ bewertet. Lobenswert sind auch der Tragekomfort und die Verarbeitung, aber der Falltest wurde nicht bestanden. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/66f566acf3e984027cee0d5e"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -6042,7 +7285,7 @@
       "batteryHours": null,
       "weightGrams": 29.0,
       "bluetooth": null,
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201936727_-ie-600-sennheiser.html",
       "image": "assets/testde/ct-113-2024-kabel-ic21776-0269-00.webp",
       "price": 699.0,
       "priceSource": "test.de",
@@ -6057,7 +7300,18 @@
         "available": true,
         "page": 11
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.7,
+        "gradeText": "gut (1,7)",
+        "label": "gut",
+        "date": "2024-09-13",
+        "dateText": "13.09.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die InEars klingen hervorragend und sie sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort im Alltag ist hoch, sogar bei Bewegungen, und die Bedienung klappt ohne größere Probleme. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/66f566abf3e984027cee0d52"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -6096,7 +7350,7 @@
       "batteryHours": null,
       "weightGrams": 12.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201921950_-momentum-true-wireless-3-sennheiser.html",
       "image": "assets/testde/ct-113-ic21776-0110-00.webp",
       "price": 100.0,
       "priceSource": "test.de",
@@ -6111,7 +7365,18 @@
         "available": true,
         "page": 11
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.8,
+        "gradeText": "gut (1,8)",
+        "label": "gut",
+        "date": "2022-10-06",
+        "dateText": "06.10.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die InEars klingen gut und sie sind unempfindlich gegenüber Störeinflüsse. Das ANC arbeitet hervorragend, der Tragekomfort ist stets hoch und die Bedienung klappt ohne größere Probleme. Der Akku hält 7:15 Stunden durch, was ein guter Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/644a6a71507a3f66291decb0"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -6173,7 +7438,7 @@
       "batteryHours": null,
       "weightGrams": 13.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201921913_-sport-true-wireless-sennheiser.html",
       "image": "assets/testde/ct-113-ic21776-0109-00.webp",
       "price": 97.0,
       "priceSource": "test.de",
@@ -6188,7 +7453,18 @@
         "available": true,
         "page": 11
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.9,
+        "gradeText": "gut (1,9)",
+        "label": "gut",
+        "date": "2022-10-06",
+        "dateText": "06.10.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Sennheiser Sport True Wireless liefern einen guten Klang und sie sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort ist stets einwandfrei und die Bedienung klappt ohne größere Probleme. Die Akkulaufzeit beträgt 7:15 Stunden, was ein guter Wert ist. Schadstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/644a6a71507a3f66291decb2"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -6200,7 +7476,7 @@
       "batteryHours": null,
       "weightGrams": 13.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/207336847_-opendots-one-shokz.html",
       "image": "assets/testde/ct-113-2023-ic21776-0426-00.webp",
       "price": 155.0,
       "priceSource": "test.de",
@@ -6215,7 +7491,18 @@
         "available": true,
         "page": 11
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.4,
+        "gradeText": "gut (2,4)",
+        "label": "gut",
+        "date": "2026-01-28",
+        "dateText": "28.01.2026",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Kopfhörer lassen sich einwandfrei handhaben und sie sitzen gut, auch beim Sport. Ihr Klang ist aber nicht mittelmäßig. Die Akkulaufzeit beträgt 8:30 Stunden.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/69fb363667c9451b9b78f288"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -6227,7 +7514,7 @@
       "batteryHours": null,
       "weightGrams": 19.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/206515881_-openfit-2-open-ear-headphones-shokz.html",
       "image": "assets/testde/ct-113-2023-ic21776-0403-00.webp",
       "price": 167.0,
       "priceSource": "test.de",
@@ -6242,7 +7529,18 @@
         "available": true,
         "page": 11
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.4,
+        "gradeText": "gut (2,4)",
+        "label": "gut",
+        "date": "2025-12-16",
+        "dateText": "16.12.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Fazit: Der Klang wurde mit „gut“ benotet und auch der Tragekomfort sowie die Handhabung sind lobenswert. Die Akkulaufzeit beträgt 8 Stunden und das Lade-Case kann die Kopfhörer aufladen, bevor es wieder mit Strom besorgt werden muss.",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/69415a259707c2063a2d22b6",
+        "history": [],
+        "source": "idealo"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -6254,7 +7552,7 @@
       "batteryHours": null,
       "weightGrams": 19.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/206704847_-openfit-2-shokz.html",
       "image": "assets/testde/ct-113-2023-ic21776-0402-00.webp",
       "price": 162.0,
       "priceSource": "test.de",
@@ -6269,7 +7567,18 @@
         "available": true,
         "page": 12
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.4,
+        "gradeText": "gut (2,4)",
+        "label": "gut",
+        "date": "2025-12-16",
+        "dateText": "16.12.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist gut und auch der Tragekomfort sowie die Bedienung können überzeugen. Die Akkulaufzeit beträgt 8:15 Stunden. An der Haltbarkeit und den Inhaltsstoffen gibt es nichts auszusetzen.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/69415a259707c2063a2d22b4"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -6335,7 +7644,7 @@
       "batteryHours": null,
       "weightGrams": 30.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/200749011_-openmove-shokz.html",
       "image": "assets/testde/ct-113-ic21776-0139-00.webp",
       "price": 80.0,
       "priceSource": "test.de",
@@ -6350,7 +7659,18 @@
         "available": true,
         "page": 12
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 3.4,
+        "gradeText": "befriedigend (3,4)",
+        "label": "befriedigend",
+        "date": "2022-11-29",
+        "dateText": "29.11.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Tragekomfort ist hoch, auch bei Bewegungen. Allerdings ist die Klangqualität enttäuschend, aber auch andere Knochenschall-Kopfhörer im Vergleichstest klingen nicht besser. Punkten kann stattdessen die lange Akkulaufzeit von 13:15 Stunden (Bestwert im Test). Auch an der Haltbarkeit gibt es nichts auszusetzen.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/63988e311d87312f405465c8"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -6362,7 +7682,7 @@
       "batteryHours": null,
       "weightGrams": 28.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201853150_-openrun-pro-shokz.html",
       "image": "assets/testde/ct-113-ic21776-0140-00.webp",
       "price": 352.0,
       "priceSource": "test.de",
@@ -6377,7 +7697,18 @@
         "available": false,
         "page": 12
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 3.1,
+        "gradeText": "befriedigend (3,1)",
+        "label": "befriedigend",
+        "date": "2022-11-29",
+        "dateText": "29.11.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Kopfhörer sitzen gut, auch bei Bewegungen. Die Handhabung könnte aber besser sein und als Headset sind sie keine gute Wahl. Enttäuschend ist die Klangqualität, aber auch andere Knochenschall-Kopfhörer klingen nicht besser. Besonders lobenswert ist hingegen die enorme Akkulaufzeit von 10:15 Stunden.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/63988e311d87312f405465c6"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -6524,7 +7855,7 @@
       "batteryHours": null,
       "weightGrams": 8.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201389407_-dime-tw-skullcandy.html",
       "image": "assets/testde/ct-113-ic21776-0028-00.webp",
       "price": 33.0,
       "priceSource": "test.de",
@@ -6539,7 +7870,18 @@
         "available": true,
         "page": 12
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.6,
+        "gradeText": "befriedigend (2,6)",
+        "label": "befriedigend",
+        "date": "2021-10-08",
+        "dateText": "08.10.2021",
+        "tester": "Stiftung Warentest online und in der Ausgabe 11/2021",
+        "verdict": "Die Skullcandy Dime liefern einen guten Klang ab und sie sind wenig anfällig für Störeinflüsse. Auf eine aktive Geräuschunterdrückung musst Du hier aber verzichten. Der Tragekomfort ist stets gut. Die Akkulaufzeit liegt bei 3,5 Stunden, was ein schwacher Wert ist. An der Haltbarkeit und den Inhaltsstoffen gibt es nichts auszusetzen.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6170171e8837ba28b7d8ca09"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -6551,7 +7893,7 @@
       "batteryHours": null,
       "weightGrams": 248.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/207830993_-hesh-540-anc-skullcandy.html",
       "image": "assets/testde/ct-113-2023-ic21776-0407-00.webp",
       "price": 99.0,
       "priceSource": "test.de",
@@ -6566,7 +7908,18 @@
         "available": true,
         "page": 12
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.3,
+        "gradeText": "gut (2,3)",
+        "label": "gut",
+        "date": "2026-01-08",
+        "dateText": "08.01.2026",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist gut, aber die Geräuschunterdrückung ist nur mittelmäßig. Der Tragekomfort geht in Ordnung und die Bedienung gelingt ohne Probleme. Der Akku hält beeindruckende 91,5 Stunden durch.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6971efa60cdac26f07b69208"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -6605,7 +7958,7 @@
       "batteryHours": null,
       "weightGrams": 11.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/206558385_-method-360-anc-skullcandy.html",
       "image": "assets/testde/ct-113-2023-ic21776-0404-00.webp",
       "price": 97.0,
       "priceSource": "test.de",
@@ -6620,7 +7973,18 @@
         "available": true,
         "page": 12
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.7,
+        "gradeText": "befriedigend (2,7)",
+        "label": "befriedigend",
+        "date": "2025-12-16",
+        "dateText": "16.12.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die InEars klingen gut, sie sind unempfindlich gegenüber Störeinflüsse und bieten ein starkes ANC. Außerdem sitzen sie stets gut und lassen sich prima handhaben. Der Akku hält 7 Stunden durch, was ein guter Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/69415a259707c2063a2d22b2"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -6659,7 +8023,7 @@
       "batteryHours": null,
       "weightGrams": 16.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201801329_-push-active-skullcandy.html",
       "image": "assets/testde/ct-113-ic21776-0150-00.webp",
       "price": 64.0,
       "priceSource": "test.de",
@@ -6674,7 +8038,18 @@
         "available": true,
         "page": 12
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.2,
+        "gradeText": "gut (2,2)",
+        "label": "gut",
+        "date": "2023-01-24",
+        "dateText": "24.01.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Kopfhörer klingen gut und sie sind unempfindlich gegenüber Störeinflüsse. Als Headset machen sie einen guten Job. Der Tragekomfort und die Bedienung sind jedoch nur mittelmäßig. Die Akkulaufzeit beträgt 9:30 Stunden, was ein hervorragender Wert ist. Die Haltbarkeit ist ebenfalls hoch und Schadstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/63f3365d507a3f66291dd4dd"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -6686,7 +8061,7 @@
       "batteryHours": null,
       "weightGrams": 18.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204751820_-push-anc-active-skullcandy.html",
       "image": "assets/testde/ct-113-2023-ic21776-0317-00.webp",
       "price": 83.0,
       "priceSource": "test.de",
@@ -6701,7 +8076,18 @@
         "available": true,
         "page": 12
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2,
+        "gradeText": "gut (2,0)",
+        "label": "gut",
+        "date": "2024-12-04",
+        "dateText": "04.12.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität und die aktive Geräuschunterdrückung wurden mit „gut“ benotet. Der Tragekomfort ist stets sehr hoch und die Bedienung klappt ohne größere Probleme. Die Akkulaufzeit beträgt 7:15 Stunden, was ein guter Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/676040226545e2610cc6d9a9"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -6713,7 +8099,7 @@
       "batteryHours": null,
       "weightGrams": 15.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204751824_-push-play-active-skullcandy.html",
       "image": "assets/testde/ct-113-2023-ic21776-0316-00.webp",
       "price": 45.0,
       "priceSource": "test.de",
@@ -6728,7 +8114,18 @@
         "available": true,
         "page": 12
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.8,
+        "gradeText": "gut (1,8)",
+        "label": "gut",
+        "date": "2024-12-04",
+        "dateText": "04.12.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist gut und der Tragekomfort ist sehr hoch, sogar beim Sport. Die Bedienung gelingt ohne größere Probleme. Der Akku hält beeindruckende 11:15 Stunden durch.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/676040226545e2610cc6d9ab"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -6740,7 +8137,7 @@
       "batteryHours": null,
       "weightGrams": 12.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203235366_-rail-anc-skullcandy.html",
       "image": "assets/testde/ct-113-2023-ic21776-0235-00.webp",
       "price": 80.0,
       "priceSource": "test.de",
@@ -6755,7 +8152,18 @@
         "available": true,
         "page": 12
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2,
+        "gradeText": "gut (2,0)",
+        "label": "gut",
+        "date": "2024-02-06",
+        "dateText": "06.02.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität und die aktive Geräuschunterdrückung wurden mit „gut“ benotet. Der Tragekomfort ist hoch, im Alltag sowie beim Sport. Die Akkulaufzeit beträgt 8:15 Stunden, was ein guter Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/65fc4f1b0e10316925de4284"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -6844,7 +8252,7 @@
       "batteryHours": null,
       "weightGrams": 8.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201840161_-linkbuds-sony.html",
       "image": "assets/testde/ct-113-ic21776-0088-00.webp",
       "price": 136.0,
       "priceSource": "test.de",
@@ -6859,7 +8267,18 @@
         "available": true,
         "page": 13
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.8,
+        "gradeText": "befriedigend (2,8)",
+        "label": "befriedigend",
+        "date": "2022-06-29",
+        "dateText": "29.06.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist ordentlich, doch die Konkurrenz von Technics und Beats klingt besser. Der Tragekomfort ist stets gut, die Bedienung klappt ohne größere Probleme und als Headset lassen sich die Linkbuds prima nutzen. Die Akkulaufzeit von 5,5 Stunden ist aber wenig beeindruckend. Problematische Inhaltsstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6306129a6641e07d08b446c4"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -6898,7 +8317,7 @@
       "batteryHours": null,
       "weightGrams": 9.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204903428_-linkbuds-fit-sony.html",
       "image": "assets/testde/ct-113-2023-ic21776-0341-00.webp",
       "price": 171.0,
       "priceSource": "test.de",
@@ -6913,7 +8332,18 @@
         "available": false,
         "page": 13
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.2,
+        "gradeText": "gut (2,2)",
+        "label": "gut",
+        "date": "2025-02-04",
+        "dateText": "04.02.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist gut, aber das ANC ist nur mittelmäßig. Der Tragekomfort ist hoch, sogar beim Sport. Die Akkulaufzeit beträgt 5,5 Stunden, was ein mäßiger Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/67bdd04fb71744763e64c073"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -6952,7 +8382,7 @@
       "batteryHours": null,
       "weightGrams": 9.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201961564_-linkbuds-s-sony.html",
       "image": "assets/testde/ct-113-ic21776-0137-00.webp",
       "price": 190.0,
       "priceSource": "test.de",
@@ -6967,7 +8397,18 @@
         "available": false,
         "page": 13
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2,
+        "gradeText": "gut (2,0)",
+        "label": "gut",
+        "date": "2022-12-07",
+        "dateText": "07.12.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Sony LinkBuds S liefert eine gute Klangqualität, sie sind unempfindlich gegenüber Störeinflüsse und sie unterdrücken effektiv Außengeräusche. Sie sitzen zudem stets gut und machen auch als Headset einen prima Job. Der Akku hält 6:45 Stunden durch, was ein guter Wert ist. An der Haltbarkeit der Kopfhörer gibt ebenfalls es nichts auszusetzen.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/63988e311d87312f405465c2"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -7083,7 +8524,7 @@
       "batteryHours": null,
       "weightGrams": 11.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201600347_-wf-c500-sony.html",
       "image": "assets/testde/ct-113-ic21776-0070-00.webp",
       "price": 100.0,
       "priceSource": "test.de",
@@ -7098,7 +8539,18 @@
         "available": true,
         "page": 13
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.2,
+        "gradeText": "gut (2,2)",
+        "label": "gut",
+        "date": "2022-01-28",
+        "dateText": "28.01.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Sony WF-C500 klingt ordentlich, muss sich aber der Konkurrenz geschlagen geben. Der Tragekomfort ist überzeugend, sogar bei Bewegungen. Der In-Ear-Kopfhörer eignet sich auch prima als Headset. Die Akkulaufzeit beträgt 12:45 Stunden, was ein hervorragender Wert ist. Lobenswert sind zudem die Haltbarkeit und der Verzicht auf problematische Inhaltsstoffe.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/62160752154d593f960ca754"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -7160,7 +8612,7 @@
       "batteryHours": null,
       "weightGrams": 9.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202611583_-wf-c700n-sony.html",
       "image": "assets/testde/ct-113-2023-ic21776-0192-00.webp",
       "price": 130.0,
       "priceSource": "test.de",
@@ -7175,7 +8627,18 @@
         "available": true,
         "page": 13
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.1,
+        "gradeText": "gut (2,1)",
+        "label": "gut",
+        "date": "2023-08-02",
+        "dateText": "02.08.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Sony WF-C700N klingen gut und sie sind unempfindlich gegenüber Störeinflüsse. Die Geräuschunterdrückung funktioniert einwandfrei, der Tragekomfort ist stets gut und die Bedienung klappt ohne Probleme. Die Akkulaufzeit beträgt 8,5 Stunden, was ein solider Wert ist. Schadstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/64e88d07b2ef3a51203a7651"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -7187,7 +8650,7 @@
       "batteryHours": null,
       "weightGrams": 10.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/206190069_-wf-c710n-sony.html",
       "image": "assets/testde/ct-113-2023-ic21776-0377-00.webp",
       "price": 73.0,
       "priceSource": "test.de",
@@ -7202,7 +8665,18 @@
         "available": true,
         "page": 13
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.8,
+        "gradeText": "gut (1,8)",
+        "label": "gut",
+        "date": "2025-09-26",
+        "dateText": "26.09.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Klang ist gut und auch die aktive Geräuschunterdrückung kann überzeugen. Lobenswert sind zudem der Tragekomfort, die Bedienung und die Akkulaufzeit von 8:45 Stunden.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6902194b45db616e1a51aa2d"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -7292,7 +8766,7 @@
       "batteryHours": null,
       "weightGrams": 143.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202334768_-wh-ch520-sony.html",
       "image": "assets/testde/ct-113-2023-ic21776-0187-00.webp",
       "price": 38.0,
       "priceSource": "test.de",
@@ -7307,7 +8781,18 @@
         "available": true,
         "page": 13
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.2,
+        "gradeText": "gut (2,2)",
+        "label": "gut",
+        "date": "2023-08-02",
+        "dateText": "02.08.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Sony WH-CH520 bietet nur einen mittelmäßigen Klang, ist aber unempfindlich gegenüber Störeinflüsse. Der Tragekomfort geht in Ordnung und die Bedienung ist einfach. Der Kopfhörer lässt sich auch prima als Headset nutzen. Die Akkulaufzeit liegt bei 58:45 Stunden, was ein hervorragender Wert ist. Schadstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/64e88d07b2ef3a51203a766b"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -7369,7 +8854,7 @@
       "batteryHours": null,
       "weightGrams": 20.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201904710_-wi-c100-sony.html",
       "image": "assets/testde/ct-113-ic21776-0160-00.webp",
       "price": 32.0,
       "priceSource": "test.de",
@@ -7384,7 +8869,18 @@
         "available": true,
         "page": 13
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.2,
+        "gradeText": "gut (2,2)",
+        "label": "gut",
+        "date": "2023-02-14",
+        "dateText": "14.02.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Kopfhörer von Sony klingen ordentlich und sie sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort ist stets überzeugen und die Bedienung klappt ohne größere Probleme. Deutlichen Verbesserungsbedarf gibt es bei den Gebrauchsinformationen. Die Akkulaufzeit beträgt 26 Stunden was ein spitzenmäßiger Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/63f3365d507a3f66291dd4d5"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -7396,7 +8892,7 @@
       "batteryHours": null,
       "weightGrams": 13.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/206219724_-aeroclip-soundcore.html",
       "image": "assets/testde/ct-113-2023-ic21776-0415-00.webp",
       "price": 129.0,
       "priceSource": "test.de",
@@ -7411,7 +8907,18 @@
         "available": true,
         "page": 13
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.1,
+        "gradeText": "gut (2,1)",
+        "label": "gut",
+        "date": "2026-01-28",
+        "dateText": "28.01.2026",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die AeroClip können in den Bereich Klangqualität, Bedienung, Tragekomfort und Sporttauglichkeit überzeugen. Der Akku hält 7:30 Stunden durch, was ein guter Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/69fb363667c9451b9b78f28a"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -7558,7 +9065,7 @@
       "batteryHours": null,
       "weightGrams": 11.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202962279_-liberty-4-nc-soundcore.html",
       "image": "assets/testde/ct-113-2023-ic21776-0214-00.webp",
       "price": 85.0,
       "priceSource": "test.de",
@@ -7573,7 +9080,18 @@
         "available": true,
         "page": 14
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2,
+        "gradeText": "gut (2,0)",
+        "label": "gut",
+        "date": "2023-12-13",
+        "dateText": "13.12.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist gut und das ANC macht einen überzeugenden Eindruck. Der Tragekomfort im Alltag ist stets einwandfrei und die Bedienung klappt ohne Probleme. Die Akkulaufzeit beträgt 8:30 Stunden, was ein mäßiger Wert ist. Schadstoffe gibt es nicht.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6580307f32bbc73c87fef2fb"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -7635,7 +9153,7 @@
       "batteryHours": null,
       "weightGrams": 10.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/206346726_-liberty-5-soundcore.html",
       "image": "assets/testde/ct-113-2023-ic21776-0399-00.webp",
       "price": 91.0,
       "priceSource": "test.de",
@@ -7650,7 +9168,18 @@
         "available": true,
         "page": 14
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.8,
+        "gradeText": "gut (1,8)",
+        "label": "gut",
+        "date": "2025-12-16",
+        "dateText": "16.12.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die InEars klingen gut, sie sind unempfindlich gegenüber Störeinflüsse und unterdrücken prima Umgebungsgeräusche. Der Tragekomfort im Alltag ist hoch, sogar bei Bewegungen, und die Bedienung klappt einwandfrei. Die Akkulaufzeit beträgt 7:15 Stunden was ein guter Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/69415a259707c2063a2d22ae"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -7901,7 +9430,7 @@
       "batteryHours": null,
       "weightGrams": 9.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201779090_-eah-az40e-technics.html",
       "image": "assets/testde/ct-113-ic21776-0093-00.webp",
       "price": 145.0,
       "priceSource": "test.de",
@@ -7916,7 +9445,18 @@
         "available": false,
         "page": 14
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.1,
+        "gradeText": "gut (2,1)",
+        "label": "gut",
+        "date": "2022-06-29",
+        "dateText": "29.06.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die InEars klingen gut und sie sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort ist hoch, auch bei Bewegungen, und die Bedienung im Alltag klappt einwandfrei. Als Headset ist das Ganze ebenfalls empfehlenswert. Der Akku hält 7:15 Stunden durch, was ein guter Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6306129a6641e07d08b446c6"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -7928,7 +9468,7 @@
       "batteryHours": null,
       "weightGrams": 9.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202904576_-eah-az40m2-technics.html",
       "image": "assets/testde/ct-113-2023-ic21776-0208-00.webp",
       "price": 125.0,
       "priceSource": "test.de",
@@ -7943,7 +9483,18 @@
         "available": true,
         "page": 14
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.9,
+        "gradeText": "gut (1,9)",
+        "label": "gut",
+        "date": "2023-10-20",
+        "dateText": "20.10.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist gut und das ANC macht einen hervorragenden Job. Der Tragekomfort im Alltag ist stets einwandfrei und die Bedienung klappt ohne Probleme. Die Akkulaufzeit beträgt 5:45 Stunden, was ein mäßiger Wert ist. Schadstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/653660cc26f8812316b3bb2e"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -7955,7 +9506,7 @@
       "batteryHours": null,
       "weightGrams": 12.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201652419_-eah-az60e-technics.html",
       "image": "assets/testde/ct-113-ic21776-0077-00.webp",
       "price": 209.0,
       "priceSource": "test.de",
@@ -7970,7 +9521,18 @@
         "available": true,
         "page": 14
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2,
+        "gradeText": "gut (2,0)",
+        "label": "gut",
+        "date": "2022-04-01",
+        "dateText": "01.04.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Technics EAH-AZ60 gehören zu den besten InEars, denn sie klingen gut und besitzen ein starkes ANC. Die Akkulaufzeit von 6:45 Stunden liegt ebenfalls im grünen Bereich, auch wenn einige Konkurrenten mehr Ausdauer bieten. Der Tragekomfort im Alltag ist gut und die Bedienung klappt ohne größere Probleme.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/625ec56d5ec3546f6a0b25b3"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -7982,7 +9544,7 @@
       "batteryHours": null,
       "weightGrams": 12.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202898921_-eah-az80-technics.html",
       "image": "assets/testde/ct-113-2023-ic21776-0207-00.webp",
       "price": 222.0,
       "priceSource": "test.de",
@@ -7997,7 +9559,18 @@
         "available": true,
         "page": 14
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.7,
+        "gradeText": "gut (1,7)",
+        "label": "gut",
+        "date": "2023-10-20",
+        "dateText": "20.10.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Technics EAH-AZ80 liefern eine ausgezeichnete Klangqualität, sie sind unempfindlich gegenüber Störeinflüsse und besitzen eine sehr starke Geräuschunterdrückung. Tragekomfort ist hoch, sogar bei Bewegungen. Die Akkulaufzeit beträgt 7:15 Stunden, was ein mittelmäßiger Wert ist. Schadstoffe wurden nicht fesgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/653660cc26f8812316b3bb2a"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -8009,7 +9582,7 @@
       "batteryHours": null,
       "weightGrams": 20.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/205570260_-airy-open-tws-teufel.html",
       "image": "assets/testde/ct-113-2023-ic21776-0353-00.webp",
       "price": 100.0,
       "priceSource": "test.de",
@@ -8024,7 +9597,18 @@
         "available": true,
         "page": 14
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 3.2,
+        "gradeText": "befriedigend (3,2)",
+        "label": "befriedigend",
+        "date": "2025-09-26",
+        "dateText": "26.09.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Kopfhörer sitzen stets sehr gut, auch beim Sport. Allerdings klingen sie nur mittelmäßig. Der Akku hält 6:30 Stunden durch, was ein guter Wert ist. In der Ummantelung der Ohrbügel wurden Schadstoffe entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6902194b45db616e1a51aa2f"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -8090,7 +9674,7 @@
       "batteryHours": null,
       "weightGrams": 9.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203944182_-airy-tws-2-teufel.html",
       "image": "assets/testde/ct-113-2023-ic21776-0273-00.webp",
       "price": 70.0,
       "priceSource": "test.de",
@@ -8105,7 +9689,18 @@
         "available": true,
         "page": 15
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.8,
+        "gradeText": "befriedigend (2,8)",
+        "label": "befriedigend",
+        "date": "2024-06-19",
+        "dateText": "19.06.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Teufel Airy TWS 2 klingen ordentlich, sie besitzen ein starkes ANC und sie sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort ist hoch, sogar beim Sport. Die Bedienung klappt ohne Probleme. Der Akku hält 6 Stunden, was ein mittelmäßiger Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/66797f02994c0b64c874ad64"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -8117,7 +9712,7 @@
       "batteryHours": null,
       "weightGrams": 11.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/205626638_-airy-tws-pro-teufel.html",
       "image": "assets/testde/ct-113-2023-ic21776-0362-00.webp",
       "price": 130.0,
       "priceSource": "test.de",
@@ -8132,7 +9727,18 @@
         "available": true,
         "page": 15
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.4,
+        "gradeText": "gut (2,4)",
+        "label": "gut",
+        "date": "2025-07-01",
+        "dateText": "01.07.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die InEars klingen gut, ihr ANC arbeitet einwandfrei und sie sind fast unempfindlich gegenüber Störeinflüsse. Die Bedienung ist einfach und der Tragekomfort ist hoch. Der Akku hält 3:15 Stunden, was ein schwacher Wert ist. Schadstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/687f34dcd5f5c27f900cf77d"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -8225,7 +9831,7 @@
       "batteryHours": null,
       "weightGrams": 12.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204126481_-real-blue-tws-3-teufel.html",
       "image": "assets/testde/ct-113-2023-ic21776-0289-00.webp",
       "price": 120.0,
       "priceSource": "test.de",
@@ -8240,7 +9846,18 @@
         "available": true,
         "page": 15
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.3,
+        "gradeText": "gut (2,3)",
+        "label": "gut",
+        "date": "2024-11-05",
+        "dateText": "05.11.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist hoch, aber das ANC macht nur einen mittelmäßigen Job. Die Bedienung und der Tragekomfort wurden mit „gut“ benotet. Der Akku hält 9 Stunden durch, was ein einwandfreier Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/676040226545e2610cc6d9b7"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -8252,7 +9869,7 @@
       "batteryHours": null,
       "weightGrams": 177.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/200972067_-supreme-on-teufel.html",
       "image": "assets/testde/ct-113-ic21776-0016-00.webp",
       "price": 100.0,
       "priceSource": "test.de",
@@ -8267,7 +9884,18 @@
         "available": true,
         "page": 15
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.7,
+        "gradeText": "befriedigend (2,7)",
+        "label": "befriedigend",
+        "date": "2021-10-08",
+        "dateText": "08.10.2021",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Supreme On von Teufel liefert einen ordentlichen Sound, doch viele Konkurrenten klingen besser. Der Tragekomfort ist einwandfrei, sogar bei Bewegungen. Die Akkulaufzeit beträgt 25:45 Stunden, was ein mittelmäßiger Wert ist. Die Haltbarkeit ist einwandfrei und Schadstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6170171e8837ba28b7d8ca2b"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -8360,7 +9988,7 @@
       "batteryHours": null,
       "weightGrams": 8.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204790837_-buds-5-xiaomi.html",
       "image": "assets/testde/ct-113-2023-ic21776-0339-00.webp",
       "price": 75.0,
       "priceSource": "test.de",
@@ -8375,7 +10003,18 @@
         "available": true,
         "page": 15
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 4.4,
+        "gradeText": "ausreichend (4,4)",
+        "label": "ausreichend",
+        "date": "2025-02-04",
+        "dateText": "04.02.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Klang, der Tragekomfort und die Bedienung gehen in Ordnung, aber das ANC enttäuscht. Die Akkulaufzeit liegt bei 3:15 Stunden, was ein dürftiger Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/67bdd04fb71744763e64c075"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -8414,7 +10053,7 @@
       "batteryHours": null,
       "weightGrams": 10.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201585346_-redmi-buds-3-pro-xiaomi.html",
       "image": "assets/testde/ct-113-ic21776-0071-00.webp",
       "price": 40.0,
       "priceSource": "test.de",
@@ -8429,7 +10068,18 @@
         "available": true,
         "page": 15
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.5,
+        "gradeText": "gut (2,5)",
+        "label": "gut",
+        "date": "2022-01-28",
+        "dateText": "28.01.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Redmi Buds 3 Pro klingen gut und auch die aktive Geräuschunterdrückung kann überzeugen. Der Tragekomfort ist hoch und die Bedienung im Alltag klappt ohne größere Probleme. Allerdings sollte Xiaomi eine richtige Gebrauchsanleitung anbieten. Die Akkulaufzeit beträgt 5,5 Stunden, was noch ein guter Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/62160752154d593f960ca756"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -8441,7 +10091,7 @@
       "batteryHours": null,
       "weightGrams": 11.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202123428_-redmi-buds-4-pro-xiaomi.html",
       "image": "assets/testde/ct-113-ic21776-0175-00.webp",
       "price": 63.0,
       "priceSource": "test.de",
@@ -8456,7 +10106,18 @@
         "available": true,
         "page": 15
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.4,
+        "gradeText": "gut (2,4)",
+        "label": "gut",
+        "date": "2023-05-15",
+        "dateText": "15.05.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Redmi Buds 4 Pro punkten mit einer guten Klangqualität und einem starken ANC. Außerdem sind die unempfindlich gegenüber Störeinflüsse. Die Bedienung und der Tragekomfort im Alltag sind einwandfrei. Verbesserungsbedarf gibt es aber bei den Gebrauchsinformationen. Die Akkulaufzeit liegt bei mäßigen 5:15 Stunden.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/64675848507a3f66291df065"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -8495,7 +10156,7 @@
       "batteryHours": null,
       "weightGrams": 10.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203762229_-redmi-buds-5-pro-xiaomi.html",
       "image": "assets/testde/ct-113-2023-ic21776-0290-00.webp",
       "price": 68.0,
       "priceSource": "test.de",
@@ -8510,7 +10171,18 @@
         "available": true,
         "page": 15
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.1,
+        "gradeText": "gut (2,1)",
+        "label": "gut",
+        "date": "2024-11-05",
+        "dateText": "05.11.2024",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Redmi Buds 5 Pro klingen gut, sind unempfindlich gegenüber Störeinflüsse und unterdrücken prima Umgebungsgeräusche. Sie sitzen gut und lassen sich einfach bedienen. Allerdings ist eine vernünftige Bedienungsanleitung wünschenswert. Der Akku hält 10:45 Stunden durch, was ein guter Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/676040226545e2610cc6d9b9"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -8522,7 +10194,7 @@
       "batteryHours": null,
       "weightGrams": 10.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/205856816_-redmi-buds-6-xiaomi.html",
       "image": "assets/testde/ct-113-2023-ic21776-0417-00.webp",
       "price": 45.0,
       "priceSource": "test.de",
@@ -8537,7 +10209,18 @@
         "available": true,
         "page": 15
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.4,
+        "gradeText": "gut (2,4)",
+        "label": "gut",
+        "date": "2026-01-28",
+        "dateText": "28.01.2026",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Ohrhörer sitzen gut, auch beim Sport, und sie lassen sich prima handhaben. Es gibt ein starkes ANC, aber der Klang ist nicht ganz so beeindruckend. Die Akkulaufzeit beträgt 5:30 Stunden, was ein mittelmäßiger Wert ist.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/69fb363667c9451b9b78f28c"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -8549,7 +10232,7 @@
       "batteryHours": null,
       "weightGrams": 12.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/205805118_-redmi-buds-6-pro-xiaomi.html",
       "image": "assets/testde/ct-113-2023-ic21776-0360-00.webp",
       "price": 83.0,
       "priceSource": "test.de",
@@ -8564,7 +10247,18 @@
         "available": true,
         "page": 15
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.2,
+        "gradeText": "gut (2,2)",
+        "label": "gut",
+        "date": "2025-07-01",
+        "dateText": "01.07.2025",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Redmi Buds 6 Pro klingen gut und die Geräuschunterdrückung arbeitet hervorragend. Der Tragekomfort im Alltag ist hoch und die Bedienung ist einfach. Die Akkulaufzeit beträgt 6 Stunden, was ein mittelmäßiger Wert ist. Schadstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/687f34dcd5f5c27f900cf77f"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -8603,7 +10297,7 @@
       "batteryHours": null,
       "weightGrams": 10.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201652960_-tw-e3b-yamaha.html",
       "image": "assets/testde/ct-113-ic21776-0047-00.webp",
       "price": 90.0,
       "priceSource": "test.de",
@@ -8618,7 +10312,18 @@
         "available": true,
         "page": 16
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.7,
+        "gradeText": "befriedigend (2,7)",
+        "label": "befriedigend",
+        "date": "2022-01-10",
+        "dateText": "10.01.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Yamaha TW-E3B klingen solide und sie sind unempfindlich gegen Störeinflüsse. Ihr Tragekomfort ist gut, aber bei Bewegungen sitzen sie nicht optimal. Auch ihre Eignung als Headset ist nur „befriedigend“. Die Akkulaufzeit beträgt 4:45 Stunden, was kein besonders guter Wert ist. Die Haltbarkeit ist vorbildlich und kritische Inhaltsstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/61f0163185fbbe019a12e00f"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -8630,7 +10335,7 @@
       "batteryHours": null,
       "weightGrams": 11.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202927831_-tw-e3c-yamaha.html",
       "image": "assets/testde/ct-113-2023-ic21776-0188-00.webp",
       "price": 78.0,
       "priceSource": "test.de",
@@ -8645,7 +10350,18 @@
         "available": false,
         "page": 16
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 1.9,
+        "gradeText": "gut (1,9)",
+        "label": "gut",
+        "date": "2023-08-02",
+        "dateText": "02.08.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Yamaha TW-E3C liefern einen guten Klang und sie sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort im Alltag und beim Sport ist gut. Die Bedienung ist einfach und als Headset lassen sich die InEars prima verwenden. Die Akkulaufzeit beträgt 8,5 Stunden, was ein guter Wert ist. Schadstoffe wurden nicht entdeckt",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/64e88d07b2ef3a51203a764b"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -8657,7 +10373,7 @@
       "batteryHours": null,
       "weightGrams": 13.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201987392_-tw-e5b-yamaha.html",
       "image": "assets/testde/ct-113-ic21776-0127-00.webp",
       "price": 101.0,
       "priceSource": "test.de",
@@ -8672,7 +10388,18 @@
         "available": true,
         "page": 16
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.3,
+        "gradeText": "gut (2,3)",
+        "label": "gut",
+        "date": "2022-12-07",
+        "dateText": "07.12.2022",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist ordentlich und die Kopfhörer sind unempfindlich gegenüber Störeinflüsse. Der Tragekomfort ist gut, aber für Sport gibt es bessere Alternativen. Die Bedienung klappt ohne größere Probleme. Der Akku hält 9,5 Stunden durch, was ein sehr guter Wert ist. Auch an der Haltbarkeit der Kopfhörer gibt es nichts auszusetzen.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/63988e311d87312f405465c4"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -8684,7 +10411,7 @@
       "batteryHours": null,
       "weightGrams": 15.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202058036_-tw-e7b-yamaha.html",
       "image": "assets/testde/ct-113-ic21776-0132-00.webp",
       "price": 65.0,
       "priceSource": "test.de",
@@ -8699,7 +10426,18 @@
         "available": true,
         "page": 16
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.4,
+        "gradeText": "gut (2,4)",
+        "label": "gut",
+        "date": "2023-01-24",
+        "dateText": "24.01.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Yamaha TW-E7B klingen einwandfrei, sie sind unempfindlich gegenüber Störeinflüsse und die aktive Geräuschunterdrückung macht einen guten Job. Der Tragekomfort im Alltag ist gut und die Bedienung klappt ohne größere Probleme. Der Akku hält 6:15 Stunden durch, was ein mittelmäßiger Wert ist. Kritische Inhaltsstoffe wurden nicht entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/63f3365e507a3f66291dd4df"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -8711,7 +10449,7 @@
       "batteryHours": null,
       "weightGrams": 15.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202044261_-tw-es5a-yamaha.html",
       "image": "assets/testde/ct-113-ic21776-0172-00.webp",
       "price": 127.0,
       "priceSource": "test.de",
@@ -8726,7 +10464,18 @@
         "available": true,
         "page": 16
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.3,
+        "gradeText": "gut (2,3)",
+        "label": "gut",
+        "date": "2023-05-15",
+        "dateText": "15.05.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Die Klangqualität ist einwandfrei und die Yamaha-InEars sind unempfindlich gegenüber Störeinflüsse. Im Alltag ist der Tragekomfort hoch, doch bei Bewegungen sitzen sie unsicher. Die Bedienung geht in Ordnung und der Akku hält lange durch (Laufzeit von 8 Stunden). Schadstoffe wurden nicht festgestellt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/64675848507a3f66291df067"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -8738,7 +10487,7 @@
       "batteryHours": null,
       "weightGrams": 331.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201062886_-yh-e700a-yamaha.html",
       "image": "assets/testde/ct-113-ic21776-0017-00.webp",
       "price": 260.0,
       "priceSource": "test.de",
@@ -8753,7 +10502,18 @@
         "available": true,
         "page": 16
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.6,
+        "gradeText": "befriedigend (2,6)",
+        "label": "befriedigend",
+        "date": "2021-10-08",
+        "dateText": "08.10.2021",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Yamaha YH-E700A klingt nur mittelmäßig, doch er besitzt eine starke aktive Geräuschunterdrückung. Der Tragekomfort ist gut, bei Bewegungen sitzt der Kopfhörer aber nicht mehr gut. Die Akkulaufzeit von 26,5 Stunden ist mäßig. An der Haltbarkeit gibt es nichts auszusetzen und es wurden auch keine Schadstoffe entdeckt.",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/6170171e8837ba28b7d8ca29"
+      },
       "retrievedAt": "2026-12-04"
     },
     {
@@ -8765,7 +10525,7 @@
       "batteryHours": null,
       "weightGrams": 345.0,
       "bluetooth": "ja",
-      "url": null,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202788057_-yh-e700b-yamaha.html",
       "image": "assets/testde/ct-113-2023-ic21776-0189-00.webp",
       "price": 314.0,
       "priceSource": "test.de",
@@ -8780,7 +10540,18 @@
         "available": false,
         "page": 16
       },
-      "warentest": null,
+      "warentest": {
+        "grade": 2.8,
+        "gradeText": "befriedigend (2,8)",
+        "label": "befriedigend",
+        "date": "2023-08-02",
+        "dateText": "02.08.2023",
+        "tester": "Stiftung Warentest online",
+        "verdict": "Der Yamaha YH-E700B liefert einen ordentlich Klang und er ist unempfindlich gegenüber Störeinflüsse. Seine aktive Geräuschunterdrückung könnte besser sein und auch beim Tragekomfort gibt es noch Optimierungsbedarf: Beim Sport sitzt der Kopfhörer zu locker. Leider macht der Akku schnell schlapp (25 Stunden).",
+        "history": [],
+        "source": "idealo",
+        "reportUrl": "https://www.idealo.de/offerpage/redirect/testreport/64e88d07b2ef3a51203a7675"
+      },
       "retrievedAt": "2026-12-04"
     }
   ]
