@@ -1,10 +1,16 @@
 {
   "name": "idealo-warentest-headphone-ranking",
-  "version": "3.0.0",
+  "version": "4.1.1",
   "private": true,
   "type": "module",
-  "description": "Browserbasierte Erfassung sichtbarer idealo-Testnoten und GitHub-Pages-Rangliste.",
+  "description": "Kopfhörer-Ranking nach den Stiftung-Warentest-Noten auf idealo – mit Webserver, Live-Abruf, Collector und Browser-Erweiterung.",
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
-    "test": "node --test"
+    "start": "node server.mjs",
+    "test": "node --test",
+    "collect": "node scripts/collect.mjs",
+    "check": "node --check server.mjs && node --check app.js && node --check scripts/parser.mjs && node --check scripts/ui-model.mjs && node --check scripts/collect.mjs && node --check extension/content.js && node --check extension/popup.js"
   }
 }

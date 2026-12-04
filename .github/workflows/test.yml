@@ -1,4 +1,4 @@
-name: Test browser collector and ranking parser
+name: Tests und Syntaxprüfung
 
 on:
   push:
@@ -16,17 +16,33 @@ jobs:
     steps:
       - name: Repository auschecken
         uses: actions/checkout@v4
+
       - name: Node.js einrichten
         uses: actions/setup-node@v4
         with:
           node-version: '22'
+
       - name: JavaScript-Syntax prüfen
         run: |
+          node --check server.mjs
+          node --check app.js
+          node --check scripts/parser.mjs
+          node --check scripts/ui-model.mjs
+          node --check scripts/collect.mjs
           node --check extension/content.js
           node --check extension/popup.js
-          node --check scripts/parser.mjs
           node --check tests/parser.test.mjs
+          node --check tests/contracts.test.mjs
+          node --check tests/server.test.mjs
+          node --check tests/ui-model.test.mjs
+
       - name: Erweiterungsmanifest prüfen
-        run: node -e "JSON.parse(require('node:fs').readFileSync('extension/manifest.json', 'utf8'))"
+        run: |
+          node -e "const fs=require('node:fs'); const m=JSON.parse(fs.readFileSync('extension/manifest.json','utf8')); if(Array.isArray(m)||m.manifest_version!==3) throw new Error('kein gültiges MV3-Manifest'); console.log('Manifest OK');"
+
+      - name: Datensatz prüfen
+        run: |
+          node -e "const fs=require('node:fs'); const d=JSON.parse(fs.readFileSync('data/ranking.json','utf8')); if(!Array.isArray(d.products)||!d.products.length) throw new Error('ranking.json ohne Produkte'); for(const p of d.products){ if(!(p.warentest&&p.warentest.grade>=1&&p.warentest.grade<=6)) throw new Error('Produkt ohne Stiftung-Note: '+p.name); } console.log(d.products.length+' Produkte mit Stiftung-Warentest-Note');"
+
       - name: Parser-Tests ausführen
         run: npm test

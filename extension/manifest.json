@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "idealo Stiftung-Warentest Collector",
-  "version": "1.0.1",
-  "description": "Speichert die auf einer geöffneten idealo-Produktseite sichtbare Stiftung-Warentest-Note lokal im Browser.",
+  "version": "2.0.0",
+  "description": "Liest die Stiftung-Warentest-Note aus dem Testberichte-Block einer geöffneten idealo-Produktseite und speichert sie lokal.",
   "permissions": ["storage"],
   "host_permissions": ["https://www.idealo.de/*"],
   "browser_specific_settings": {
